@@ -1,0 +1,2001 @@
+Booking ID,Guests,Nights,Room type,Lead time,Deposit paid,Channel,Season,Previous stays,No-show or late cancellation
+1,3,1,Family,47,No,Website,Peak,1,0
+2,5,5,Family,5,No,Website,Peak,0,1
+3,5,1,Family,35,Yes,Booking.com,Off season,5,0
+4,1,4,Single,37,No,Website,Peak,5,0
+5,2,2,Double,13,No,Website,Peak,3,1
+6,2,5,Double,16,Yes,Booking.com,Normal,4,0
+7,2,1,Double,35,No,Booking.com,Off season,2,0
+8,3,1,Family,42,Yes,Phone,Peak,1,0
+9,2,3,Double,29,No,Website,Normal,2,1
+10,2,6,Double,59,Yes,Booking.com,Off season,1,0
+11,1,2,Single,29,No,Phone,Off season,5,0
+12,4,7,Family,49,Yes,Website,Peak,2,0
+13,1,2,Single,58,No,Website,Off season,3,1
+14,4,2,Family,16,Yes,Website,Off season,4,0
+15,5,4,Family,57,No,Phone,Peak,1,0
+16,1,7,Single,3,Yes,Website,Off season,1,0
+17,2,5,Double,4,No,Phone,Off season,3,0
+18,3,6,Family,46,Yes,Booking.com,Off season,2,0
+19,2,1,Double,18,No,Website,Normal,0,0
+20,4,5,Family,48,Yes,Booking.com,Peak,5,0
+21,5,5,Family,12,Yes,Phone,Peak,4,0
+22,3,5,Family,20,No,Website,Peak,2,0
+23,2,2,Double,3,Yes,Booking.com,Peak,0,0
+24,1,7,Single,34,Yes,Website,Off season,3,0
+25,1,3,Single,33,No,Website,Off season,5,0
+26,4,4,Family,42,No,Phone,Off season,3,1
+27,1,1,Single,21,Yes,Booking.com,Off season,1,0
+28,1,1,Single,45,Yes,Website,Peak,0,0
+29,1,5,Single,15,No,Booking.com,Normal,1,0
+30,5,5,Family,30,Yes,Phone,Normal,1,1
+31,4,3,Family,27,No,Phone,Off season,0,0
+32,3,1,Family,25,No,Website,Peak,1,1
+33,2,2,Double,27,Yes,Phone,Normal,1,0
+34,1,4,Single,51,Yes,Website,Off season,4,0
+35,1,7,Single,54,Yes,Website,Normal,3,0
+36,2,1,Double,10,No,Website,Normal,2,0
+37,2,3,Double,27,No,Website,Peak,2,1
+38,1,5,Single,47,Yes,Booking.com,Normal,0,1
+39,2,5,Double,58,Yes,Website,Off season,0,0
+40,1,5,Single,4,Yes,Phone,Peak,4,0
+41,3,5,Family,5,No,Booking.com,Off season,4,0
+42,2,2,Double,42,No,Website,Normal,3,1
+43,4,4,Family,20,Yes,Website,Normal,4,0
+44,1,1,Single,34,Yes,Booking.com,Normal,1,0
+45,1,2,Single,23,No,Website,Normal,4,0
+46,5,5,Family,0,No,Booking.com,Peak,1,0
+47,1,6,Single,35,Yes,Phone,Normal,4,1
+48,2,2,Double,43,No,Booking.com,Normal,2,0
+49,1,1,Single,40,No,Phone,Peak,0,1
+50,1,6,Single,16,Yes,Booking.com,Normal,4,0
+51,3,1,Family,4,Yes,Booking.com,Peak,2,0
+52,1,4,Single,8,Yes,Phone,Normal,0,0
+53,1,6,Single,15,Yes,Phone,Off season,3,0
+54,3,2,Family,55,Yes,Website,Normal,0,1
+55,2,7,Double,59,No,Booking.com,Off season,1,1
+56,3,4,Family,55,Yes,Phone,Peak,1,0
+57,2,3,Double,19,Yes,Website,Peak,5,0
+58,2,3,Double,55,Yes,Phone,Normal,5,0
+59,5,3,Family,60,Yes,Website,Normal,1,0
+60,2,1,Double,6,No,Phone,Off season,2,0
+61,3,4,Family,57,Yes,Phone,Peak,5,0
+62,5,6,Family,46,Yes,Phone,Normal,0,0
+63,2,5,Double,20,Yes,Booking.com,Normal,4,0
+64,2,3,Double,25,No,Booking.com,Peak,1,0
+65,2,6,Double,47,Yes,Booking.com,Off season,2,0
+66,1,3,Single,18,Yes,Phone,Off season,4,0
+67,2,4,Double,28,Yes,Booking.com,Normal,5,0
+68,1,3,Single,32,No,Website,Peak,5,1
+69,1,2,Single,1,Yes,Website,Normal,4,0
+70,1,4,Single,26,Yes,Booking.com,Off season,3,0
+71,1,2,Single,41,Yes,Website,Normal,1,1
+72,5,4,Family,3,Yes,Website,Normal,1,0
+73,5,5,Family,38,No,Phone,Off season,5,0
+74,2,7,Double,58,No,Website,Off season,3,0
+75,1,7,Single,40,No,Booking.com,Normal,5,1
+76,2,1,Double,45,No,Website,Normal,2,1
+77,3,2,Family,9,Yes,Phone,Off season,1,0
+78,1,4,Single,26,No,Booking.com,Normal,3,1
+79,2,4,Double,57,Yes,Booking.com,Normal,3,1
+80,2,3,Double,48,No,Phone,Off season,5,0
+81,3,4,Family,14,No,Phone,Normal,0,1
+82,5,7,Family,25,Yes,Phone,Peak,4,0
+83,2,5,Double,36,Yes,Website,Off season,3,1
+84,2,2,Double,3,No,Phone,Normal,1,0
+85,2,7,Double,56,No,Phone,Normal,2,0
+86,2,1,Double,47,Yes,Phone,Peak,5,1
+87,3,7,Family,1,Yes,Website,Peak,4,0
+88,1,4,Single,42,Yes,Booking.com,Peak,3,0
+89,2,2,Double,38,Yes,Website,Normal,0,0
+90,2,5,Double,43,No,Phone,Off season,1,1
+91,5,2,Family,6,No,Booking.com,Off season,0,0
+92,3,3,Family,34,No,Booking.com,Normal,0,0
+93,2,1,Double,54,No,Phone,Peak,3,0
+94,4,6,Family,9,No,Website,Off season,4,0
+95,2,5,Double,51,No,Phone,Normal,5,0
+96,2,7,Double,15,Yes,Phone,Normal,1,0
+97,5,6,Family,24,No,Website,Normal,2,1
+98,1,3,Single,51,No,Phone,Normal,4,0
+99,2,5,Double,0,Yes,Website,Peak,5,0
+100,3,6,Family,30,No,Phone,Peak,0,1
+101,2,6,Double,15,No,Booking.com,Off season,2,0
+102,4,4,Family,47,No,Phone,Off season,3,1
+103,2,2,Double,7,Yes,Phone,Peak,5,0
+104,3,2,Family,13,No,Phone,Off season,4,0
+105,5,3,Family,6,Yes,Phone,Peak,2,0
+106,1,6,Single,34,Yes,Phone,Peak,0,0
+107,3,6,Family,55,No,Website,Peak,4,1
+108,2,4,Double,21,Yes,Website,Normal,3,0
+109,1,4,Single,31,Yes,Booking.com,Off season,5,1
+110,1,7,Single,36,No,Website,Peak,0,0
+111,2,5,Double,38,Yes,Booking.com,Normal,3,0
+112,2,7,Double,37,No,Phone,Off season,4,1
+113,3,7,Family,13,Yes,Phone,Off season,0,1
+114,1,5,Single,4,Yes,Website,Normal,3,0
+115,2,3,Double,2,Yes,Phone,Off season,2,0
+116,2,1,Double,43,Yes,Phone,Off season,4,0
+117,1,4,Single,7,Yes,Booking.com,Peak,2,0
+118,1,1,Single,10,No,Booking.com,Off season,4,0
+119,2,1,Double,29,No,Booking.com,Normal,2,0
+120,2,4,Double,5,Yes,Phone,Off season,2,0
+121,1,1,Single,14,Yes,Booking.com,Normal,4,1
+122,1,4,Single,33,No,Phone,Peak,4,1
+123,2,1,Double,30,No,Phone,Normal,2,0
+124,1,3,Single,26,No,Phone,Off season,3,0
+125,3,4,Family,5,No,Phone,Normal,0,0
+126,2,7,Double,32,Yes,Booking.com,Off season,3,0
+127,1,5,Single,23,No,Booking.com,Normal,0,1
+128,3,3,Family,28,No,Website,Peak,5,0
+129,1,6,Single,10,No,Booking.com,Peak,4,0
+130,1,7,Single,58,Yes,Phone,Peak,5,0
+131,2,6,Double,18,No,Phone,Normal,3,1
+132,3,4,Family,12,Yes,Website,Normal,3,0
+133,4,7,Family,0,No,Booking.com,Normal,4,0
+134,4,7,Family,9,No,Booking.com,Normal,2,0
+135,4,4,Family,59,No,Website,Off season,1,0
+136,1,7,Single,49,No,Website,Normal,5,0
+137,2,4,Double,42,Yes,Phone,Peak,1,0
+138,4,7,Family,6,No,Website,Off season,3,1
+139,1,4,Single,55,Yes,Website,Normal,2,0
+140,4,6,Family,5,No,Booking.com,Off season,3,0
+141,5,7,Family,31,Yes,Booking.com,Peak,1,0
+142,2,2,Double,47,Yes,Phone,Peak,5,0
+143,1,4,Single,10,No,Website,Peak,2,0
+144,2,3,Double,23,No,Website,Peak,4,0
+145,3,2,Family,11,Yes,Booking.com,Normal,4,0
+146,2,5,Double,9,Yes,Phone,Off season,2,0
+147,3,7,Family,29,No,Booking.com,Off season,1,1
+148,2,5,Double,19,No,Booking.com,Normal,3,0
+149,1,4,Single,54,No,Website,Peak,3,0
+150,4,6,Family,18,Yes,Booking.com,Normal,2,1
+151,5,1,Family,58,No,Phone,Peak,4,0
+152,1,6,Single,12,No,Booking.com,Off season,5,0
+153,1,6,Single,6,Yes,Phone,Normal,0,0
+154,3,1,Family,58,No,Phone,Off season,3,1
+155,1,7,Single,34,No,Booking.com,Off season,2,0
+156,2,7,Double,60,No,Phone,Off season,2,0
+157,2,1,Double,9,Yes,Booking.com,Off season,5,0
+158,4,1,Family,50,No,Website,Normal,4,1
+159,2,6,Double,47,No,Booking.com,Normal,5,0
+160,1,6,Single,14,No,Website,Off season,4,0
+161,3,6,Family,4,No,Booking.com,Normal,5,0
+162,1,1,Single,60,Yes,Phone,Normal,0,1
+163,3,4,Family,29,No,Booking.com,Off season,5,0
+164,2,5,Double,47,Yes,Phone,Off season,0,0
+165,4,3,Family,2,No,Website,Normal,3,0
+166,2,1,Double,43,No,Booking.com,Off season,2,1
+167,2,2,Double,7,No,Website,Off season,1,0
+168,3,1,Family,50,No,Website,Peak,4,1
+169,3,5,Family,13,Yes,Phone,Peak,4,1
+170,1,2,Single,34,No,Website,Peak,5,0
+171,1,1,Single,22,Yes,Booking.com,Normal,0,0
+172,1,2,Single,47,No,Booking.com,Peak,5,1
+173,2,7,Double,23,Yes,Phone,Off season,1,0
+174,1,6,Single,50,No,Phone,Off season,0,1
+175,2,7,Double,25,No,Booking.com,Peak,3,0
+176,2,1,Double,57,Yes,Phone,Off season,1,1
+177,2,5,Double,40,No,Phone,Off season,4,1
+178,5,4,Family,6,Yes,Booking.com,Off season,4,0
+179,1,4,Single,28,Yes,Phone,Normal,3,0
+180,3,3,Family,27,No,Booking.com,Normal,2,0
+181,4,1,Family,5,Yes,Website,Normal,0,0
+182,2,7,Double,8,Yes,Booking.com,Off season,4,0
+183,1,4,Single,22,No,Booking.com,Peak,2,0
+184,2,1,Double,36,Yes,Website,Off season,3,1
+185,1,3,Single,54,No,Website,Normal,4,1
+186,2,7,Double,35,Yes,Booking.com,Off season,5,0
+187,1,3,Single,44,No,Phone,Normal,0,1
+188,1,5,Single,42,No,Website,Peak,5,0
+189,1,1,Single,47,Yes,Phone,Normal,3,0
+190,2,3,Double,46,No,Booking.com,Off season,0,0
+191,1,2,Single,48,Yes,Booking.com,Peak,2,0
+192,2,4,Double,38,No,Phone,Normal,1,0
+193,1,3,Single,27,Yes,Phone,Off season,5,0
+194,5,3,Family,2,Yes,Phone,Off season,0,1
+195,2,2,Double,49,Yes,Phone,Normal,2,1
+196,2,6,Double,27,Yes,Website,Normal,4,0
+197,5,7,Family,42,No,Website,Normal,5,1
+198,1,4,Single,58,Yes,Phone,Off season,3,0
+199,5,4,Family,18,Yes,Phone,Peak,2,0
+200,4,7,Family,44,No,Website,Normal,0,1
+201,4,5,Family,5,No,Phone,Off season,2,1
+202,1,1,Single,32,Yes,Booking.com,Off season,1,0
+203,2,3,Double,46,Yes,Website,Peak,1,0
+204,1,5,Single,9,Yes,Website,Off season,3,0
+205,5,4,Family,43,No,Booking.com,Normal,1,0
+206,2,4,Double,40,No,Phone,Off season,0,1
+207,1,3,Single,29,No,Website,Peak,2,0
+208,1,6,Single,55,Yes,Booking.com,Off season,4,0
+209,5,7,Family,47,Yes,Phone,Off season,5,1
+210,4,5,Family,9,Yes,Phone,Peak,2,0
+211,1,5,Single,41,Yes,Website,Peak,5,0
+212,2,5,Double,33,Yes,Phone,Normal,2,0
+213,2,6,Double,38,Yes,Booking.com,Off season,2,1
+214,1,5,Single,43,No,Phone,Normal,5,0
+215,3,3,Family,5,Yes,Phone,Normal,5,0
+216,2,2,Double,38,Yes,Phone,Off season,3,0
+217,2,7,Double,8,Yes,Booking.com,Off season,3,0
+218,1,3,Single,19,Yes,Website,Normal,3,0
+219,1,2,Single,4,No,Website,Off season,4,0
+220,3,6,Family,21,Yes,Booking.com,Normal,1,0
+221,5,7,Family,57,Yes,Booking.com,Normal,0,0
+222,5,2,Family,28,No,Booking.com,Normal,1,0
+223,2,7,Double,50,No,Website,Normal,5,0
+224,2,4,Double,49,No,Phone,Off season,4,1
+225,1,7,Single,12,Yes,Phone,Peak,5,0
+226,2,5,Double,59,Yes,Booking.com,Off season,0,1
+227,1,3,Single,28,Yes,Phone,Peak,1,0
+228,2,1,Double,26,Yes,Phone,Off season,2,0
+229,1,3,Single,14,Yes,Phone,Peak,5,0
+230,1,2,Single,2,No,Phone,Off season,1,0
+231,2,4,Double,39,Yes,Website,Peak,2,0
+232,1,5,Single,60,No,Website,Normal,1,1
+233,1,2,Single,26,No,Website,Peak,3,0
+234,1,6,Single,32,Yes,Booking.com,Peak,2,0
+235,4,2,Family,36,No,Website,Off season,5,1
+236,2,1,Double,33,Yes,Phone,Normal,0,0
+237,2,3,Double,47,Yes,Phone,Peak,2,1
+238,5,1,Family,49,No,Website,Peak,2,0
+239,3,7,Family,49,No,Booking.com,Normal,5,1
+240,1,1,Single,45,No,Website,Normal,1,1
+241,1,1,Single,20,No,Booking.com,Normal,4,0
+242,1,7,Single,41,Yes,Phone,Normal,0,0
+243,2,3,Double,7,No,Phone,Normal,5,0
+244,2,3,Double,11,No,Booking.com,Normal,2,0
+245,4,7,Family,5,No,Website,Normal,4,0
+246,1,5,Single,18,No,Website,Peak,2,0
+247,2,4,Double,38,No,Website,Off season,3,1
+248,1,6,Single,55,No,Booking.com,Normal,2,0
+249,1,1,Single,42,No,Phone,Off season,5,0
+250,1,2,Single,54,No,Website,Peak,0,1
+251,4,3,Family,24,Yes,Booking.com,Peak,5,0
+252,2,3,Double,28,Yes,Booking.com,Peak,4,0
+253,2,6,Double,17,Yes,Website,Peak,5,0
+254,4,5,Family,7,No,Phone,Off season,3,1
+255,4,6,Family,58,No,Website,Peak,1,0
+256,2,2,Double,57,No,Website,Off season,2,0
+257,3,5,Family,34,No,Phone,Peak,5,0
+258,5,2,Family,50,No,Booking.com,Peak,0,0
+259,1,2,Single,50,No,Website,Normal,4,0
+260,2,7,Double,35,Yes,Booking.com,Peak,0,0
+261,5,4,Family,33,No,Phone,Off season,0,1
+262,2,6,Double,4,No,Phone,Off season,4,1
+263,5,5,Family,11,Yes,Phone,Off season,0,0
+264,3,3,Family,10,Yes,Phone,Off season,1,0
+265,4,7,Family,5,No,Website,Off season,4,1
+266,4,5,Family,34,Yes,Booking.com,Off season,1,0
+267,3,2,Family,42,No,Booking.com,Peak,0,1
+268,5,3,Family,41,Yes,Booking.com,Normal,4,0
+269,2,6,Double,34,No,Booking.com,Normal,3,1
+270,4,3,Family,29,Yes,Booking.com,Peak,1,0
+271,2,4,Double,13,No,Booking.com,Peak,2,0
+272,2,6,Double,55,No,Phone,Peak,2,0
+273,1,3,Single,15,No,Website,Normal,3,1
+274,1,1,Single,18,No,Booking.com,Normal,1,0
+275,1,7,Single,20,No,Website,Peak,3,0
+276,2,4,Double,56,No,Phone,Peak,0,0
+277,4,2,Family,13,No,Website,Peak,2,0
+278,5,4,Family,18,Yes,Website,Normal,1,0
+279,4,7,Family,25,No,Website,Normal,0,0
+280,1,3,Single,35,No,Website,Normal,4,0
+281,4,7,Family,39,Yes,Website,Peak,3,0
+282,2,5,Double,60,No,Website,Peak,4,0
+283,3,1,Family,2,Yes,Booking.com,Normal,3,0
+284,1,5,Single,57,Yes,Phone,Off season,2,1
+285,5,7,Family,19,No,Booking.com,Off season,4,0
+286,4,4,Family,52,Yes,Phone,Normal,5,1
+287,2,5,Double,19,Yes,Booking.com,Normal,2,0
+288,5,2,Family,46,Yes,Booking.com,Normal,1,0
+289,5,7,Family,53,No,Website,Off season,1,1
+290,3,2,Family,1,No,Phone,Normal,1,0
+291,1,4,Single,32,No,Booking.com,Off season,0,0
+292,3,5,Family,20,No,Booking.com,Normal,2,0
+293,2,5,Double,21,No,Booking.com,Off season,5,0
+294,4,5,Family,30,Yes,Website,Normal,4,0
+295,2,7,Double,18,Yes,Booking.com,Off season,3,0
+296,2,5,Double,59,No,Phone,Peak,4,0
+297,2,4,Double,52,No,Website,Normal,0,1
+298,3,3,Family,59,No,Booking.com,Normal,5,0
+299,1,7,Single,34,No,Booking.com,Off season,2,1
+300,5,5,Family,15,Yes,Website,Off season,4,0
+301,1,1,Single,6,No,Phone,Off season,3,1
+302,1,1,Single,35,Yes,Phone,Off season,3,0
+303,1,7,Single,18,No,Phone,Off season,0,0
+304,1,6,Single,36,Yes,Booking.com,Off season,5,0
+305,1,2,Single,26,Yes,Website,Normal,3,0
+306,4,1,Family,0,No,Booking.com,Off season,0,0
+307,2,3,Double,29,No,Website,Off season,3,1
+308,1,3,Single,10,No,Booking.com,Normal,5,1
+309,4,7,Family,18,Yes,Website,Off season,5,0
+310,2,5,Double,20,Yes,Phone,Off season,0,1
+311,1,4,Single,20,Yes,Website,Normal,3,0
+312,2,3,Double,19,Yes,Phone,Off season,2,0
+313,1,6,Single,7,No,Phone,Peak,3,0
+314,4,6,Family,7,No,Phone,Off season,1,1
+315,1,4,Single,9,No,Booking.com,Off season,2,0
+316,4,7,Family,34,Yes,Website,Off season,4,0
+317,1,5,Single,28,No,Website,Off season,0,1
+318,5,2,Family,36,Yes,Website,Normal,4,0
+319,3,6,Family,37,No,Website,Off season,3,0
+320,2,2,Double,32,No,Phone,Off season,0,1
+321,4,6,Family,1,No,Phone,Peak,5,1
+322,1,1,Single,27,No,Booking.com,Peak,4,0
+323,1,4,Single,2,No,Phone,Peak,1,0
+324,5,4,Family,23,No,Phone,Normal,3,1
+325,5,2,Family,41,No,Website,Peak,4,1
+326,1,6,Single,14,Yes,Website,Normal,3,0
+327,4,5,Family,24,Yes,Website,Normal,2,0
+328,1,6,Single,48,Yes,Website,Off season,3,0
+329,1,2,Single,13,Yes,Website,Off season,0,0
+330,5,7,Family,3,Yes,Booking.com,Peak,3,0
+331,3,7,Family,55,Yes,Website,Off season,2,1
+332,5,3,Family,36,No,Website,Normal,1,0
+333,3,4,Family,19,No,Website,Off season,4,0
+334,1,6,Single,43,No,Booking.com,Normal,0,0
+335,5,4,Family,50,No,Booking.com,Normal,3,1
+336,2,2,Double,48,No,Website,Peak,2,0
+337,1,7,Single,29,Yes,Booking.com,Normal,3,0
+338,1,4,Single,15,No,Website,Normal,5,1
+339,2,7,Double,23,Yes,Booking.com,Off season,1,1
+340,2,6,Double,38,Yes,Website,Peak,4,0
+341,3,4,Family,13,No,Phone,Peak,1,0
+342,3,6,Family,48,No,Website,Off season,4,0
+343,2,2,Double,35,No,Phone,Normal,3,0
+344,2,3,Double,16,No,Booking.com,Normal,3,1
+345,4,7,Family,53,No,Website,Normal,2,0
+346,3,6,Family,9,Yes,Phone,Off season,4,0
+347,2,3,Double,9,Yes,Phone,Peak,3,0
+348,1,4,Single,35,No,Phone,Normal,5,0
+349,2,4,Double,10,No,Website,Peak,5,0
+350,1,5,Single,41,Yes,Booking.com,Peak,0,0
+351,3,7,Family,0,No,Website,Off season,1,1
+352,1,1,Single,13,No,Phone,Peak,4,0
+353,4,6,Family,31,Yes,Website,Off season,4,0
+354,1,5,Single,46,No,Booking.com,Normal,0,0
+355,5,4,Family,51,Yes,Website,Peak,4,1
+356,1,5,Single,33,No,Phone,Normal,3,1
+357,2,4,Double,36,Yes,Booking.com,Peak,2,0
+358,1,6,Single,54,Yes,Website,Normal,3,0
+359,2,1,Double,40,Yes,Booking.com,Peak,0,0
+360,2,6,Double,50,No,Booking.com,Peak,4,0
+361,1,2,Single,57,No,Phone,Peak,0,0
+362,2,5,Double,36,Yes,Website,Normal,0,0
+363,3,7,Family,52,No,Website,Normal,1,0
+364,4,6,Family,57,No,Phone,Off season,1,0
+365,5,1,Family,32,No,Website,Peak,3,1
+366,1,3,Single,38,No,Phone,Peak,5,1
+367,2,4,Double,14,No,Booking.com,Normal,3,1
+368,5,4,Family,5,No,Website,Off season,0,1
+369,1,4,Single,45,Yes,Booking.com,Normal,2,0
+370,1,1,Single,60,No,Phone,Normal,2,1
+371,1,2,Single,27,No,Booking.com,Off season,4,0
+372,1,1,Single,22,Yes,Booking.com,Off season,2,0
+373,1,3,Single,26,No,Website,Off season,4,0
+374,1,5,Single,33,Yes,Booking.com,Normal,1,1
+375,2,3,Double,31,Yes,Website,Peak,3,0
+376,2,4,Double,50,Yes,Phone,Normal,1,0
+377,2,5,Double,39,Yes,Phone,Peak,1,0
+378,2,3,Double,53,No,Phone,Normal,2,1
+379,5,2,Family,19,No,Booking.com,Off season,1,0
+380,1,4,Single,20,No,Booking.com,Off season,5,0
+381,3,3,Family,24,No,Phone,Normal,0,0
+382,1,5,Single,34,Yes,Booking.com,Off season,0,0
+383,2,6,Double,13,No,Phone,Off season,0,0
+384,2,6,Double,31,Yes,Booking.com,Normal,1,0
+385,1,6,Single,27,No,Website,Normal,4,0
+386,2,5,Double,32,No,Booking.com,Peak,2,0
+387,5,6,Family,58,Yes,Website,Peak,5,0
+388,1,6,Single,39,Yes,Booking.com,Off season,5,0
+389,2,7,Double,27,Yes,Website,Peak,2,0
+390,5,5,Family,37,Yes,Phone,Normal,3,0
+391,5,6,Family,32,Yes,Phone,Peak,3,1
+392,2,1,Double,7,Yes,Phone,Normal,2,0
+393,1,5,Single,30,No,Phone,Peak,3,0
+394,2,3,Double,4,No,Website,Off season,0,1
+395,2,6,Double,6,Yes,Booking.com,Peak,4,0
+396,1,3,Single,35,No,Phone,Peak,3,0
+397,1,6,Single,42,No,Phone,Peak,5,0
+398,1,4,Single,37,No,Phone,Peak,5,1
+399,2,7,Double,45,Yes,Booking.com,Peak,4,1
+400,2,2,Double,29,Yes,Phone,Off season,3,0
+401,4,5,Family,24,No,Booking.com,Peak,2,0
+402,2,5,Double,11,No,Booking.com,Off season,0,0
+403,2,1,Double,15,No,Website,Peak,2,0
+404,4,4,Family,38,Yes,Booking.com,Normal,3,1
+405,5,6,Family,58,Yes,Booking.com,Peak,3,0
+406,1,3,Single,53,No,Booking.com,Peak,2,0
+407,2,2,Double,12,No,Booking.com,Off season,5,0
+408,4,4,Family,45,No,Phone,Peak,0,0
+409,1,3,Single,2,No,Website,Off season,2,1
+410,2,5,Double,47,No,Booking.com,Off season,0,0
+411,2,7,Double,34,No,Booking.com,Peak,5,0
+412,1,4,Single,6,Yes,Phone,Peak,3,0
+413,1,4,Single,55,Yes,Website,Peak,5,0
+414,2,7,Double,45,No,Website,Off season,1,0
+415,1,7,Single,3,No,Booking.com,Normal,4,0
+416,2,6,Double,18,No,Booking.com,Normal,4,0
+417,3,2,Family,48,No,Website,Normal,5,1
+418,1,2,Single,9,No,Website,Off season,3,0
+419,5,3,Family,40,No,Phone,Normal,0,0
+420,1,4,Single,32,No,Booking.com,Normal,3,0
+421,2,5,Double,0,Yes,Booking.com,Normal,5,0
+422,2,7,Double,4,No,Website,Normal,1,0
+423,2,7,Double,18,No,Booking.com,Off season,1,0
+424,2,7,Double,21,Yes,Website,Peak,5,0
+425,2,1,Double,7,Yes,Phone,Normal,0,0
+426,2,2,Double,44,Yes,Booking.com,Normal,1,0
+427,2,1,Double,41,No,Phone,Peak,2,0
+428,3,1,Family,25,No,Booking.com,Off season,1,0
+429,1,6,Single,6,Yes,Website,Normal,0,1
+430,1,5,Single,43,No,Website,Peak,5,1
+431,1,7,Single,27,Yes,Phone,Peak,1,0
+432,3,1,Family,20,No,Phone,Peak,3,0
+433,1,6,Single,43,Yes,Website,Off season,4,1
+434,3,4,Family,22,Yes,Booking.com,Off season,1,0
+435,5,4,Family,55,Yes,Website,Peak,1,0
+436,5,4,Family,22,No,Phone,Peak,1,1
+437,1,2,Single,35,No,Booking.com,Peak,5,0
+438,1,5,Single,38,Yes,Booking.com,Normal,2,0
+439,1,4,Single,24,Yes,Website,Normal,5,0
+440,3,3,Family,59,No,Website,Normal,4,0
+441,5,2,Family,48,No,Website,Peak,4,1
+442,2,2,Double,2,Yes,Phone,Off season,2,0
+443,4,4,Family,44,No,Website,Off season,4,0
+444,1,3,Single,5,No,Website,Off season,1,0
+445,1,5,Single,20,No,Booking.com,Off season,5,0
+446,1,3,Single,44,No,Booking.com,Peak,0,1
+447,2,1,Double,29,Yes,Phone,Off season,5,0
+448,1,1,Single,0,Yes,Booking.com,Peak,1,0
+449,2,5,Double,33,No,Website,Normal,1,0
+450,2,6,Double,56,Yes,Website,Normal,3,0
+451,1,3,Single,45,Yes,Phone,Normal,4,0
+452,2,7,Double,36,Yes,Phone,Peak,2,0
+453,5,6,Family,7,Yes,Booking.com,Off season,0,1
+454,1,2,Single,2,No,Phone,Normal,1,1
+455,1,5,Single,51,No,Website,Normal,1,0
+456,4,3,Family,52,Yes,Booking.com,Normal,0,0
+457,1,2,Single,14,Yes,Phone,Peak,3,0
+458,2,3,Double,5,No,Website,Normal,1,0
+459,2,6,Double,39,Yes,Phone,Normal,4,0
+460,1,6,Single,57,Yes,Website,Peak,3,1
+461,4,6,Family,53,Yes,Phone,Peak,5,0
+462,5,3,Family,6,Yes,Booking.com,Peak,3,0
+463,1,2,Single,45,No,Website,Peak,1,0
+464,4,6,Family,57,No,Phone,Off season,0,1
+465,3,6,Family,52,No,Website,Off season,4,1
+466,3,2,Family,18,No,Phone,Normal,5,0
+467,2,3,Double,28,No,Website,Peak,1,1
+468,3,2,Family,6,Yes,Phone,Normal,2,0
+469,4,7,Family,13,No,Phone,Normal,2,0
+470,1,2,Single,51,No,Booking.com,Off season,4,1
+471,2,2,Double,5,Yes,Phone,Normal,4,1
+472,2,3,Double,52,Yes,Website,Normal,3,0
+473,3,1,Family,29,Yes,Website,Peak,0,1
+474,1,2,Single,12,No,Phone,Off season,5,0
+475,1,5,Single,37,No,Website,Peak,0,1
+476,4,7,Family,8,Yes,Phone,Peak,0,0
+477,1,2,Single,59,No,Booking.com,Normal,3,1
+478,4,2,Family,22,Yes,Website,Normal,2,0
+479,1,1,Single,39,Yes,Booking.com,Normal,3,0
+480,4,1,Family,5,No,Phone,Peak,3,1
+481,3,6,Family,51,Yes,Phone,Off season,2,0
+482,2,3,Double,58,No,Phone,Normal,1,1
+483,3,1,Family,57,No,Website,Normal,4,1
+484,3,2,Family,6,Yes,Booking.com,Peak,2,0
+485,3,7,Family,60,Yes,Booking.com,Normal,2,0
+486,1,2,Single,15,No,Booking.com,Off season,2,0
+487,1,6,Single,44,No,Booking.com,Off season,1,0
+488,1,7,Single,51,No,Booking.com,Normal,1,0
+489,1,1,Single,14,Yes,Website,Off season,3,1
+490,3,7,Family,8,No,Booking.com,Peak,2,1
+491,1,5,Single,45,Yes,Website,Off season,2,0
+492,2,6,Double,60,No,Booking.com,Peak,2,1
+493,1,2,Single,46,No,Booking.com,Normal,5,1
+494,5,6,Family,56,No,Website,Off season,4,0
+495,2,3,Double,46,No,Website,Peak,5,1
+496,5,4,Family,54,Yes,Website,Off season,2,0
+497,3,6,Family,36,Yes,Phone,Peak,2,0
+498,1,3,Single,20,Yes,Booking.com,Peak,5,0
+499,4,4,Family,0,No,Website,Peak,5,1
+500,2,7,Double,6,Yes,Website,Normal,3,0
+501,1,4,Single,31,No,Phone,Off season,3,1
+502,2,7,Double,55,Yes,Website,Normal,0,0
+503,1,3,Single,1,No,Phone,Peak,0,1
+504,2,2,Double,46,Yes,Booking.com,Peak,2,0
+505,4,6,Family,1,No,Booking.com,Peak,4,0
+506,1,1,Single,6,No,Website,Peak,3,0
+507,5,5,Family,16,No,Phone,Peak,0,1
+508,5,7,Family,31,Yes,Website,Normal,0,0
+509,2,7,Double,42,No,Website,Peak,0,1
+510,4,1,Family,30,Yes,Phone,Normal,3,0
+511,4,1,Family,41,No,Website,Normal,3,1
+512,2,1,Double,16,No,Phone,Normal,1,0
+513,3,2,Family,48,Yes,Website,Off season,2,0
+514,2,7,Double,37,Yes,Booking.com,Peak,3,0
+515,2,5,Double,43,No,Booking.com,Peak,3,1
+516,2,7,Double,45,Yes,Booking.com,Off season,4,0
+517,5,2,Family,7,No,Website,Peak,1,0
+518,1,1,Single,27,Yes,Booking.com,Normal,1,0
+519,3,7,Family,38,No,Phone,Off season,0,1
+520,4,5,Family,20,No,Booking.com,Normal,0,0
+521,5,5,Family,50,No,Website,Normal,1,1
+522,5,7,Family,60,Yes,Website,Off season,0,0
+523,4,4,Family,16,No,Booking.com,Normal,4,0
+524,1,2,Single,17,No,Website,Off season,4,0
+525,2,1,Double,25,No,Booking.com,Peak,0,0
+526,2,3,Double,1,No,Phone,Normal,2,0
+527,5,1,Family,55,Yes,Website,Normal,5,0
+528,2,3,Double,46,No,Booking.com,Off season,0,1
+529,1,7,Single,26,No,Booking.com,Normal,0,0
+530,1,1,Single,19,No,Website,Off season,4,1
+531,1,7,Single,12,Yes,Website,Peak,3,0
+532,2,6,Double,12,No,Phone,Normal,4,0
+533,1,6,Single,1,Yes,Phone,Normal,4,0
+534,2,5,Double,35,No,Phone,Peak,2,0
+535,3,3,Family,1,No,Website,Peak,4,0
+536,1,7,Single,14,Yes,Booking.com,Peak,2,0
+537,3,7,Family,49,Yes,Phone,Peak,5,1
+538,1,2,Single,16,No,Booking.com,Off season,5,1
+539,2,7,Double,22,No,Phone,Peak,3,0
+540,5,4,Family,37,Yes,Website,Off season,5,0
+541,2,5,Double,41,No,Phone,Off season,0,1
+542,2,3,Double,40,No,Phone,Normal,5,0
+543,4,2,Family,9,Yes,Website,Off season,3,0
+544,3,6,Family,1,No,Phone,Normal,3,0
+545,3,5,Family,45,Yes,Phone,Off season,5,1
+546,5,7,Family,30,No,Booking.com,Normal,1,0
+547,3,3,Family,6,No,Website,Off season,2,0
+548,3,6,Family,57,No,Booking.com,Peak,1,1
+549,4,4,Family,50,No,Phone,Normal,4,1
+550,1,4,Single,3,Yes,Phone,Peak,4,0
+551,4,5,Family,19,No,Website,Peak,1,0
+552,2,4,Double,36,No,Website,Normal,5,1
+553,1,4,Single,21,Yes,Phone,Off season,0,1
+554,2,2,Double,48,Yes,Booking.com,Peak,3,0
+555,1,2,Single,39,No,Booking.com,Normal,3,0
+556,2,4,Double,0,Yes,Booking.com,Peak,5,0
+557,1,3,Single,48,Yes,Website,Off season,0,0
+558,1,2,Single,44,No,Phone,Peak,0,1
+559,4,2,Family,4,Yes,Phone,Normal,3,0
+560,5,3,Family,27,Yes,Phone,Normal,2,0
+561,1,7,Single,25,Yes,Website,Peak,5,0
+562,1,6,Single,1,Yes,Website,Normal,5,0
+563,1,4,Single,56,No,Booking.com,Off season,0,0
+564,1,6,Single,6,Yes,Website,Off season,0,0
+565,2,1,Double,35,No,Phone,Off season,1,1
+566,5,1,Family,19,No,Booking.com,Peak,5,0
+567,5,6,Family,8,No,Website,Off season,5,0
+568,2,1,Double,50,Yes,Phone,Peak,4,1
+569,2,7,Double,33,Yes,Phone,Off season,3,1
+570,1,5,Single,31,Yes,Booking.com,Normal,2,0
+571,1,6,Single,5,Yes,Booking.com,Off season,3,0
+572,1,7,Single,32,Yes,Booking.com,Off season,0,0
+573,3,4,Family,18,No,Phone,Peak,0,0
+574,1,7,Single,18,No,Booking.com,Normal,3,0
+575,1,7,Single,48,Yes,Website,Peak,5,0
+576,2,3,Double,57,No,Booking.com,Normal,5,1
+577,2,2,Double,7,No,Phone,Normal,2,0
+578,4,7,Family,26,Yes,Website,Peak,5,0
+579,1,1,Single,26,No,Booking.com,Off season,3,1
+580,2,7,Double,22,Yes,Booking.com,Off season,1,0
+581,2,1,Double,56,No,Phone,Peak,0,1
+582,2,1,Double,45,Yes,Booking.com,Normal,4,0
+583,5,1,Family,27,Yes,Phone,Normal,5,0
+584,2,2,Double,53,Yes,Website,Off season,1,0
+585,2,7,Double,31,Yes,Website,Normal,2,0
+586,2,1,Double,32,Yes,Booking.com,Off season,3,0
+587,1,1,Single,29,No,Booking.com,Normal,0,0
+588,2,3,Double,7,No,Booking.com,Off season,0,1
+589,2,1,Double,35,Yes,Website,Off season,4,0
+590,5,2,Family,41,No,Phone,Normal,0,0
+591,2,3,Double,35,No,Booking.com,Off season,2,0
+592,1,1,Single,48,Yes,Website,Normal,2,0
+593,2,5,Double,33,No,Booking.com,Peak,0,0
+594,2,2,Double,52,No,Website,Normal,4,1
+595,1,7,Single,25,Yes,Phone,Peak,5,0
+596,2,1,Double,59,Yes,Phone,Normal,5,0
+597,3,4,Family,0,Yes,Booking.com,Normal,4,0
+598,3,6,Family,37,Yes,Booking.com,Peak,0,0
+599,5,3,Family,32,No,Phone,Off season,5,0
+600,2,4,Double,21,No,Phone,Peak,1,0
+601,5,5,Family,19,No,Booking.com,Off season,4,0
+602,1,2,Single,39,No,Booking.com,Normal,5,1
+603,5,2,Family,32,No,Booking.com,Peak,2,0
+604,5,6,Family,45,No,Booking.com,Off season,4,1
+605,2,7,Double,0,Yes,Website,Normal,1,0
+606,1,2,Single,17,Yes,Phone,Off season,2,1
+607,1,6,Single,50,No,Website,Off season,0,1
+608,2,1,Double,39,Yes,Booking.com,Off season,4,0
+609,5,3,Family,44,Yes,Phone,Normal,3,0
+610,4,5,Family,3,Yes,Booking.com,Normal,1,0
+611,2,7,Double,14,No,Booking.com,Off season,5,0
+612,3,3,Family,28,Yes,Booking.com,Peak,1,0
+613,5,1,Family,24,Yes,Phone,Normal,4,0
+614,1,5,Single,54,No,Website,Normal,3,0
+615,1,1,Single,9,No,Booking.com,Peak,5,0
+616,4,4,Family,50,No,Website,Off season,2,0
+617,1,5,Single,4,Yes,Phone,Off season,4,0
+618,2,2,Double,56,Yes,Booking.com,Normal,2,0
+619,1,7,Single,39,No,Booking.com,Off season,0,1
+620,2,4,Double,15,Yes,Website,Off season,2,0
+621,1,4,Single,16,No,Website,Off season,2,0
+622,4,4,Family,2,No,Booking.com,Peak,2,0
+623,1,2,Single,49,Yes,Booking.com,Peak,1,0
+624,1,7,Single,43,No,Website,Peak,4,0
+625,4,6,Family,52,Yes,Booking.com,Off season,1,1
+626,4,1,Family,5,Yes,Website,Peak,2,0
+627,3,3,Family,26,No,Phone,Off season,3,0
+628,1,4,Single,43,Yes,Booking.com,Peak,5,0
+629,1,7,Single,47,Yes,Booking.com,Peak,2,0
+630,1,3,Single,50,No,Booking.com,Peak,2,0
+631,2,4,Double,25,Yes,Phone,Peak,4,0
+632,4,7,Family,51,No,Booking.com,Peak,2,0
+633,5,3,Family,60,Yes,Booking.com,Off season,1,1
+634,1,5,Single,38,No,Booking.com,Off season,0,1
+635,5,6,Family,22,Yes,Phone,Off season,4,1
+636,1,2,Single,39,No,Website,Peak,1,0
+637,3,7,Family,48,No,Booking.com,Off season,0,1
+638,1,3,Single,6,Yes,Booking.com,Off season,3,0
+639,2,2,Double,42,Yes,Website,Normal,4,1
+640,1,3,Single,31,No,Phone,Off season,5,1
+641,3,5,Family,36,No,Phone,Normal,1,1
+642,1,7,Single,14,No,Phone,Normal,1,0
+643,2,4,Double,29,No,Phone,Normal,3,0
+644,1,6,Single,38,Yes,Phone,Peak,4,1
+645,5,1,Family,46,Yes,Website,Off season,5,1
+646,5,4,Family,49,Yes,Website,Off season,2,0
+647,4,6,Family,49,Yes,Phone,Normal,1,0
+648,5,7,Family,18,Yes,Phone,Off season,4,1
+649,2,5,Double,0,Yes,Booking.com,Off season,1,0
+650,1,4,Single,10,Yes,Booking.com,Off season,5,0
+651,1,6,Single,46,No,Phone,Peak,1,0
+652,1,1,Single,16,No,Website,Peak,5,1
+653,2,4,Double,30,No,Website,Peak,5,0
+654,5,6,Family,53,No,Booking.com,Normal,4,0
+655,1,4,Single,41,No,Phone,Off season,5,0
+656,1,5,Single,16,No,Website,Off season,3,0
+657,2,4,Double,50,No,Booking.com,Peak,4,0
+658,2,2,Double,14,Yes,Booking.com,Off season,2,0
+659,1,2,Single,23,Yes,Booking.com,Peak,3,0
+660,3,4,Family,43,No,Phone,Peak,4,1
+661,2,1,Double,15,Yes,Website,Off season,4,0
+662,5,1,Family,57,Yes,Website,Peak,2,0
+663,4,5,Family,36,Yes,Booking.com,Off season,5,0
+664,1,2,Single,28,No,Phone,Peak,1,0
+665,3,7,Family,37,Yes,Booking.com,Off season,4,0
+666,5,3,Family,59,No,Booking.com,Off season,0,1
+667,2,2,Double,6,Yes,Website,Off season,4,0
+668,1,5,Single,6,Yes,Phone,Off season,4,1
+669,5,7,Family,7,Yes,Phone,Off season,1,0
+670,3,7,Family,43,No,Booking.com,Normal,2,0
+671,5,4,Family,14,No,Phone,Normal,4,0
+672,5,1,Family,27,Yes,Phone,Normal,1,0
+673,1,3,Single,38,No,Phone,Peak,0,0
+674,1,5,Single,33,Yes,Booking.com,Peak,3,0
+675,4,4,Family,23,Yes,Website,Normal,5,0
+676,2,7,Double,34,No,Booking.com,Normal,4,1
+677,4,7,Family,13,No,Booking.com,Off season,3,1
+678,5,4,Family,16,No,Booking.com,Normal,5,0
+679,1,7,Single,55,Yes,Booking.com,Peak,3,0
+680,1,1,Single,13,No,Phone,Off season,4,0
+681,3,2,Family,24,Yes,Website,Peak,3,0
+682,2,1,Double,4,No,Website,Normal,0,0
+683,4,4,Family,39,No,Booking.com,Off season,0,0
+684,1,6,Single,31,No,Website,Peak,5,0
+685,4,2,Family,2,Yes,Booking.com,Peak,5,1
+686,1,6,Single,0,Yes,Website,Normal,3,0
+687,2,4,Double,37,Yes,Booking.com,Peak,5,0
+688,1,5,Single,18,No,Phone,Normal,1,0
+689,1,4,Single,59,No,Booking.com,Peak,2,1
+690,3,5,Family,4,No,Phone,Peak,4,0
+691,5,3,Family,44,No,Phone,Off season,3,0
+692,2,7,Double,29,No,Booking.com,Peak,3,1
+693,1,4,Single,40,Yes,Booking.com,Off season,1,0
+694,2,3,Double,33,Yes,Booking.com,Normal,1,0
+695,2,6,Double,47,No,Website,Off season,1,0
+696,2,2,Double,57,No,Website,Off season,5,0
+697,1,4,Single,47,Yes,Website,Off season,1,0
+698,1,2,Single,12,Yes,Booking.com,Normal,1,0
+699,1,1,Single,43,No,Booking.com,Peak,4,0
+700,2,3,Double,39,No,Phone,Off season,2,1
+701,4,4,Family,14,Yes,Website,Off season,3,0
+702,3,5,Family,22,No,Booking.com,Peak,3,0
+703,5,4,Family,20,Yes,Website,Off season,1,0
+704,1,3,Single,23,No,Website,Off season,2,1
+705,2,5,Double,21,No,Website,Normal,3,1
+706,4,3,Family,54,No,Phone,Normal,1,0
+707,5,2,Family,52,Yes,Booking.com,Normal,1,0
+708,2,2,Double,9,Yes,Phone,Peak,1,0
+709,1,7,Single,40,No,Phone,Normal,2,0
+710,3,4,Family,6,Yes,Website,Peak,2,0
+711,3,4,Family,47,No,Phone,Normal,2,0
+712,2,3,Double,1,No,Website,Normal,5,0
+713,1,5,Single,36,Yes,Phone,Normal,2,0
+714,2,7,Double,47,No,Website,Normal,4,1
+715,3,7,Family,10,No,Phone,Off season,4,0
+716,1,1,Single,10,No,Website,Normal,2,0
+717,4,5,Family,41,No,Phone,Normal,2,0
+718,4,4,Family,10,Yes,Website,Peak,5,0
+719,2,6,Double,44,Yes,Website,Peak,3,1
+720,1,4,Single,35,Yes,Website,Normal,4,0
+721,1,1,Single,16,Yes,Website,Off season,3,0
+722,1,6,Single,18,No,Booking.com,Peak,1,0
+723,1,1,Single,2,No,Phone,Normal,3,0
+724,4,5,Family,28,Yes,Booking.com,Off season,1,0
+725,2,6,Double,47,No,Booking.com,Off season,5,0
+726,2,4,Double,34,Yes,Website,Normal,2,0
+727,2,2,Double,19,Yes,Website,Off season,1,0
+728,2,5,Double,0,No,Phone,Normal,0,0
+729,2,5,Double,14,Yes,Booking.com,Normal,1,0
+730,4,4,Family,15,Yes,Booking.com,Off season,5,0
+731,2,2,Double,16,Yes,Phone,Off season,1,0
+732,5,6,Family,17,No,Booking.com,Off season,4,0
+733,2,2,Double,54,Yes,Website,Peak,2,1
+734,2,5,Double,28,No,Booking.com,Off season,3,1
+735,1,2,Single,3,Yes,Website,Peak,2,0
+736,4,6,Family,0,Yes,Website,Peak,0,0
+737,2,4,Double,19,No,Phone,Normal,5,0
+738,2,1,Double,53,Yes,Website,Normal,3,1
+739,2,2,Double,12,No,Phone,Peak,0,0
+740,3,4,Family,49,No,Website,Off season,0,1
+741,3,5,Family,42,Yes,Phone,Normal,5,0
+742,2,2,Double,40,Yes,Booking.com,Off season,4,1
+743,2,6,Double,19,Yes,Phone,Peak,5,0
+744,1,2,Single,40,No,Phone,Peak,1,0
+745,3,4,Family,50,Yes,Website,Peak,4,0
+746,2,6,Double,38,Yes,Phone,Peak,1,1
+747,1,6,Single,39,No,Booking.com,Peak,0,1
+748,1,6,Single,34,Yes,Website,Normal,1,0
+749,5,7,Family,22,No,Booking.com,Peak,0,0
+750,2,6,Double,8,No,Website,Normal,5,0
+751,2,5,Double,44,No,Website,Off season,1,0
+752,2,6,Double,29,No,Booking.com,Off season,1,1
+753,1,4,Single,18,No,Booking.com,Normal,3,1
+754,5,4,Family,46,Yes,Website,Off season,2,0
+755,1,3,Single,46,Yes,Booking.com,Off season,3,1
+756,4,7,Family,35,Yes,Booking.com,Normal,2,0
+757,2,1,Double,6,Yes,Website,Peak,1,0
+758,1,1,Single,31,Yes,Website,Peak,4,0
+759,2,6,Double,31,No,Website,Normal,1,0
+760,1,1,Single,59,Yes,Booking.com,Normal,0,0
+761,3,3,Family,35,No,Phone,Off season,0,0
+762,2,5,Double,2,Yes,Phone,Peak,1,0
+763,1,1,Single,46,Yes,Booking.com,Normal,1,1
+764,3,5,Family,40,Yes,Booking.com,Off season,4,0
+765,1,7,Single,40,No,Booking.com,Normal,5,0
+766,1,2,Single,50,Yes,Booking.com,Normal,4,0
+767,1,5,Single,38,No,Phone,Normal,4,0
+768,2,7,Double,23,No,Booking.com,Normal,5,0
+769,1,5,Single,34,Yes,Phone,Off season,5,1
+770,2,4,Double,25,Yes,Booking.com,Peak,2,0
+771,3,3,Family,0,No,Website,Peak,2,1
+772,4,5,Family,32,Yes,Website,Peak,3,0
+773,1,3,Single,23,Yes,Website,Normal,2,0
+774,2,5,Double,58,Yes,Booking.com,Peak,5,0
+775,2,2,Double,31,Yes,Booking.com,Off season,2,1
+776,4,1,Family,49,Yes,Phone,Normal,3,0
+777,1,7,Single,49,Yes,Booking.com,Off season,4,0
+778,5,4,Family,3,No,Booking.com,Peak,2,0
+779,1,3,Single,32,Yes,Website,Peak,5,0
+780,2,4,Double,48,Yes,Website,Normal,2,0
+781,1,2,Single,21,Yes,Phone,Off season,5,1
+782,2,3,Double,5,No,Booking.com,Normal,5,1
+783,1,4,Single,35,Yes,Phone,Normal,5,0
+784,5,6,Family,33,Yes,Website,Peak,2,0
+785,2,6,Double,59,Yes,Website,Off season,3,0
+786,2,2,Double,20,No,Booking.com,Off season,0,0
+787,1,3,Single,39,No,Booking.com,Peak,3,1
+788,1,2,Single,43,No,Website,Off season,0,1
+789,1,2,Single,60,Yes,Phone,Peak,2,0
+790,1,3,Single,28,No,Website,Normal,1,0
+791,1,2,Single,34,No,Booking.com,Normal,4,0
+792,1,6,Single,44,Yes,Phone,Off season,5,0
+793,2,2,Double,3,No,Website,Off season,4,1
+794,2,6,Double,60,Yes,Website,Normal,5,0
+795,4,7,Family,6,Yes,Phone,Off season,3,0
+796,2,5,Double,45,Yes,Phone,Normal,4,0
+797,1,2,Single,32,No,Booking.com,Off season,0,1
+798,4,3,Family,31,No,Booking.com,Peak,0,1
+799,2,3,Double,40,No,Website,Off season,2,0
+800,4,4,Family,56,Yes,Booking.com,Normal,1,1
+801,2,6,Double,8,Yes,Booking.com,Normal,4,0
+802,5,6,Family,14,No,Website,Off season,1,0
+803,2,5,Double,21,No,Booking.com,Peak,1,0
+804,5,6,Family,51,Yes,Website,Normal,5,0
+805,3,4,Family,58,Yes,Booking.com,Off season,1,0
+806,5,6,Family,7,Yes,Phone,Peak,5,1
+807,2,4,Double,26,No,Phone,Off season,5,0
+808,2,2,Double,49,Yes,Website,Peak,1,1
+809,5,3,Family,38,Yes,Booking.com,Peak,1,0
+810,2,1,Double,44,No,Website,Off season,4,0
+811,4,2,Family,54,No,Phone,Normal,1,1
+812,1,1,Single,26,Yes,Phone,Normal,1,0
+813,1,7,Single,13,Yes,Website,Normal,4,0
+814,2,7,Double,29,Yes,Phone,Normal,0,0
+815,2,6,Double,20,No,Booking.com,Off season,4,0
+816,5,6,Family,50,Yes,Booking.com,Peak,3,0
+817,1,2,Single,33,No,Booking.com,Peak,4,1
+818,3,2,Family,18,No,Phone,Normal,2,0
+819,2,3,Double,39,Yes,Booking.com,Off season,1,0
+820,4,1,Family,46,Yes,Website,Off season,5,0
+821,2,4,Double,20,No,Website,Peak,3,0
+822,3,4,Family,5,No,Phone,Off season,5,0
+823,1,6,Single,46,Yes,Website,Peak,5,0
+824,2,1,Double,33,No,Booking.com,Off season,4,0
+825,2,5,Double,24,Yes,Website,Normal,4,0
+826,1,2,Single,55,Yes,Website,Off season,0,0
+827,2,6,Double,49,No,Phone,Off season,1,1
+828,1,2,Single,0,No,Website,Normal,3,0
+829,3,5,Family,56,No,Website,Peak,4,0
+830,2,4,Double,28,Yes,Booking.com,Off season,0,0
+831,4,5,Family,40,Yes,Website,Peak,1,1
+832,2,1,Double,9,Yes,Booking.com,Off season,4,0
+833,1,1,Single,6,No,Website,Peak,5,0
+834,5,6,Family,38,Yes,Phone,Off season,4,0
+835,1,1,Single,49,No,Phone,Normal,3,0
+836,2,7,Double,35,Yes,Phone,Normal,1,1
+837,2,3,Double,33,No,Booking.com,Peak,5,1
+838,1,1,Single,36,Yes,Phone,Off season,5,0
+839,4,4,Family,38,No,Phone,Off season,4,0
+840,2,2,Double,39,No,Booking.com,Off season,5,0
+841,1,5,Single,14,No,Website,Peak,0,1
+842,3,6,Family,54,Yes,Booking.com,Normal,3,1
+843,2,5,Double,51,Yes,Website,Off season,1,0
+844,2,7,Double,4,No,Phone,Off season,4,1
+845,1,1,Single,43,No,Phone,Normal,5,0
+846,1,7,Single,11,Yes,Phone,Normal,5,0
+847,2,7,Double,2,Yes,Phone,Peak,5,0
+848,4,4,Family,50,No,Booking.com,Peak,4,1
+849,5,3,Family,35,Yes,Website,Off season,5,0
+850,2,1,Double,9,No,Website,Normal,3,0
+851,1,5,Single,38,No,Website,Off season,0,0
+852,2,6,Double,54,No,Booking.com,Peak,2,0
+853,2,2,Double,23,No,Phone,Peak,4,0
+854,1,3,Single,50,Yes,Website,Peak,3,0
+855,2,5,Double,9,Yes,Phone,Normal,5,0
+856,2,7,Double,20,Yes,Website,Off season,5,0
+857,1,6,Single,2,No,Phone,Off season,4,1
+858,2,1,Double,43,Yes,Phone,Normal,0,1
+859,5,3,Family,1,No,Booking.com,Peak,2,1
+860,2,3,Double,34,No,Phone,Off season,0,1
+861,1,3,Single,7,Yes,Booking.com,Off season,4,0
+862,4,5,Family,20,No,Website,Off season,2,0
+863,1,1,Single,19,No,Booking.com,Normal,0,1
+864,2,6,Double,3,Yes,Phone,Peak,0,0
+865,1,6,Single,38,No,Booking.com,Normal,2,1
+866,1,6,Single,48,Yes,Phone,Off season,1,1
+867,4,1,Family,29,No,Booking.com,Off season,5,0
+868,2,2,Double,60,Yes,Website,Off season,2,0
+869,2,2,Double,44,No,Phone,Normal,3,1
+870,2,1,Double,22,No,Phone,Peak,2,0
+871,5,2,Family,32,Yes,Phone,Off season,0,1
+872,3,7,Family,19,No,Phone,Off season,3,1
+873,1,5,Single,10,No,Phone,Peak,2,1
+874,5,4,Family,50,No,Booking.com,Normal,4,0
+875,1,6,Single,42,Yes,Booking.com,Off season,4,0
+876,1,5,Single,38,No,Phone,Off season,0,0
+877,1,3,Single,25,Yes,Booking.com,Peak,5,0
+878,2,3,Double,31,Yes,Website,Peak,1,0
+879,3,7,Family,9,Yes,Phone,Off season,2,0
+880,4,2,Family,13,No,Phone,Off season,5,1
+881,2,6,Double,58,No,Website,Off season,0,0
+882,4,7,Family,8,No,Website,Normal,4,0
+883,1,6,Single,35,No,Website,Normal,0,1
+884,5,4,Family,40,No,Booking.com,Normal,3,1
+885,3,6,Family,11,No,Website,Peak,4,0
+886,2,7,Double,26,Yes,Phone,Off season,1,1
+887,1,6,Single,1,Yes,Booking.com,Normal,5,0
+888,1,1,Single,8,No,Phone,Off season,4,0
+889,3,4,Family,32,No,Booking.com,Normal,3,1
+890,1,4,Single,38,Yes,Booking.com,Normal,5,0
+891,4,4,Family,59,No,Website,Peak,4,0
+892,2,1,Double,37,No,Booking.com,Peak,1,0
+893,4,4,Family,33,Yes,Booking.com,Off season,0,1
+894,5,6,Family,42,Yes,Booking.com,Off season,4,0
+895,2,5,Double,3,No,Booking.com,Peak,3,0
+896,2,5,Double,46,No,Phone,Normal,2,1
+897,1,6,Single,59,No,Booking.com,Off season,2,1
+898,2,5,Double,10,Yes,Booking.com,Normal,5,0
+899,2,4,Double,5,Yes,Booking.com,Peak,2,0
+900,4,3,Family,54,No,Website,Off season,0,0
+901,5,2,Family,42,No,Phone,Peak,2,0
+902,1,4,Single,11,Yes,Phone,Peak,1,0
+903,1,7,Single,31,No,Phone,Peak,5,1
+904,3,2,Family,36,No,Website,Off season,2,0
+905,1,1,Single,10,No,Phone,Normal,2,0
+906,3,4,Family,43,No,Phone,Normal,1,0
+907,2,1,Double,18,No,Phone,Off season,2,0
+908,3,1,Family,58,No,Phone,Off season,5,0
+909,2,3,Double,17,Yes,Phone,Off season,4,0
+910,5,2,Family,46,Yes,Booking.com,Normal,5,0
+911,1,3,Single,35,Yes,Booking.com,Peak,0,1
+912,1,5,Single,6,No,Phone,Peak,5,1
+913,1,1,Single,1,Yes,Website,Off season,5,0
+914,1,5,Single,40,Yes,Booking.com,Peak,0,0
+915,1,4,Single,42,Yes,Website,Off season,1,0
+916,2,6,Double,59,Yes,Booking.com,Normal,2,0
+917,5,7,Family,49,No,Phone,Peak,0,1
+918,1,4,Single,24,No,Website,Normal,2,1
+919,1,4,Single,59,Yes,Booking.com,Normal,1,0
+920,1,2,Single,34,No,Website,Off season,5,1
+921,2,6,Double,16,Yes,Website,Peak,0,0
+922,2,7,Double,28,Yes,Phone,Peak,5,0
+923,1,6,Single,24,No,Website,Off season,2,0
+924,3,5,Family,45,No,Phone,Normal,3,0
+925,1,5,Single,14,Yes,Phone,Off season,3,1
+926,4,3,Family,43,No,Phone,Peak,5,0
+927,3,3,Family,34,No,Website,Normal,2,0
+928,1,5,Single,2,No,Booking.com,Peak,2,0
+929,1,6,Single,44,No,Phone,Peak,5,1
+930,1,2,Single,2,Yes,Website,Off season,4,0
+931,2,1,Double,50,No,Phone,Off season,3,0
+932,1,1,Single,21,Yes,Phone,Off season,0,0
+933,1,7,Single,41,No,Booking.com,Off season,1,0
+934,1,1,Single,2,Yes,Phone,Off season,0,0
+935,3,2,Family,44,Yes,Website,Peak,5,1
+936,2,7,Double,50,Yes,Phone,Off season,1,0
+937,1,7,Single,52,Yes,Website,Normal,4,0
+938,1,1,Single,51,Yes,Phone,Normal,5,0
+939,2,1,Double,43,Yes,Phone,Peak,0,0
+940,2,1,Double,7,No,Website,Normal,1,0
+941,3,4,Family,15,Yes,Website,Peak,5,0
+942,1,1,Single,56,No,Website,Peak,0,1
+943,1,6,Single,41,No,Phone,Off season,3,0
+944,1,2,Single,40,No,Booking.com,Normal,3,1
+945,1,5,Single,44,Yes,Booking.com,Peak,5,0
+946,1,6,Single,52,No,Phone,Normal,0,0
+947,1,1,Single,33,Yes,Booking.com,Normal,4,0
+948,2,7,Double,40,Yes,Phone,Peak,1,1
+949,1,6,Single,54,No,Phone,Peak,1,0
+950,1,1,Single,41,No,Phone,Peak,3,1
+951,4,1,Family,6,Yes,Booking.com,Peak,1,0
+952,2,5,Double,7,Yes,Website,Off season,3,0
+953,2,4,Double,12,No,Website,Peak,2,1
+954,1,6,Single,26,Yes,Phone,Peak,0,0
+955,2,1,Double,56,No,Website,Peak,4,0
+956,2,3,Double,8,No,Booking.com,Peak,5,0
+957,2,2,Double,21,Yes,Website,Off season,4,1
+958,1,1,Single,54,No,Phone,Normal,1,0
+959,1,3,Single,38,Yes,Booking.com,Off season,1,0
+960,3,1,Family,26,No,Website,Off season,3,0
+961,2,1,Double,46,No,Booking.com,Peak,1,1
+962,3,5,Family,60,Yes,Booking.com,Peak,3,0
+963,1,4,Single,46,Yes,Phone,Off season,3,0
+964,3,4,Family,31,Yes,Website,Off season,0,0
+965,2,2,Double,8,No,Phone,Peak,5,0
+966,1,4,Single,42,No,Website,Off season,3,0
+967,5,1,Family,29,No,Website,Off season,3,1
+968,2,6,Double,29,Yes,Booking.com,Peak,3,0
+969,2,5,Double,2,No,Phone,Normal,5,0
+970,5,7,Family,13,Yes,Booking.com,Normal,5,0
+971,5,3,Family,56,Yes,Website,Normal,2,0
+972,1,3,Single,23,Yes,Booking.com,Off season,5,1
+973,3,2,Family,21,Yes,Booking.com,Peak,5,0
+974,5,2,Family,48,Yes,Phone,Normal,2,0
+975,2,3,Double,3,Yes,Phone,Normal,3,0
+976,3,4,Family,45,No,Phone,Off season,2,0
+977,3,2,Family,57,No,Website,Peak,3,0
+978,2,1,Double,6,Yes,Phone,Peak,5,0
+979,1,7,Single,13,Yes,Phone,Normal,5,0
+980,1,4,Single,22,No,Phone,Off season,5,1
+981,1,1,Single,1,Yes,Booking.com,Off season,2,0
+982,2,6,Double,41,No,Phone,Off season,5,0
+983,4,4,Family,19,Yes,Phone,Peak,2,0
+984,2,3,Double,49,Yes,Website,Normal,2,0
+985,1,5,Single,59,Yes,Booking.com,Off season,2,1
+986,1,7,Single,45,Yes,Website,Peak,0,1
+987,2,5,Double,8,No,Phone,Normal,1,1
+988,3,6,Family,20,No,Website,Normal,3,0
+989,1,5,Single,19,Yes,Website,Normal,3,0
+990,2,3,Double,9,Yes,Booking.com,Off season,4,0
+991,4,4,Family,57,No,Booking.com,Off season,1,0
+992,4,3,Family,44,Yes,Booking.com,Normal,0,1
+993,3,3,Family,1,No,Booking.com,Peak,3,0
+994,2,1,Double,38,Yes,Booking.com,Off season,1,0
+995,2,2,Double,1,Yes,Booking.com,Normal,5,0
+996,1,5,Single,25,Yes,Phone,Normal,4,0
+997,1,6,Single,23,No,Website,Off season,3,0
+998,2,1,Double,18,No,Phone,Normal,3,0
+999,1,2,Single,46,No,Booking.com,Normal,3,1
+1000,4,6,Family,57,No,Website,Off season,4,1
+1001,1,3,Single,30,No,Website,Off season,3,1
+1002,2,6,Double,58,No,Phone,Peak,4,0
+1003,3,2,Family,11,No,Phone,Off season,3,1
+1004,2,7,Double,37,No,Phone,Off season,5,1
+1005,1,7,Single,0,Yes,Phone,Normal,5,0
+1006,2,1,Double,41,No,Phone,Peak,3,0
+1007,3,1,Family,7,No,Phone,Peak,4,0
+1008,4,5,Family,27,No,Booking.com,Off season,3,0
+1009,1,3,Single,32,Yes,Phone,Peak,4,1
+1010,2,4,Double,56,Yes,Phone,Peak,0,1
+1011,2,6,Double,58,No,Website,Normal,2,0
+1012,1,5,Single,12,Yes,Website,Off season,1,0
+1013,2,7,Double,54,No,Phone,Off season,5,0
+1014,1,5,Single,37,No,Website,Peak,1,0
+1015,2,7,Double,31,No,Phone,Peak,0,1
+1016,3,7,Family,12,Yes,Phone,Normal,0,1
+1017,1,1,Single,30,No,Phone,Off season,2,1
+1018,2,5,Double,33,No,Website,Off season,2,1
+1019,1,2,Single,8,Yes,Booking.com,Peak,2,0
+1020,1,1,Single,27,Yes,Website,Peak,3,0
+1021,1,2,Single,6,Yes,Booking.com,Off season,4,1
+1022,1,3,Single,2,Yes,Phone,Off season,0,0
+1023,1,5,Single,13,Yes,Website,Off season,2,1
+1024,1,7,Single,47,No,Booking.com,Normal,2,1
+1025,5,5,Family,15,Yes,Website,Off season,0,0
+1026,3,3,Family,10,Yes,Booking.com,Peak,1,0
+1027,4,3,Family,44,Yes,Phone,Off season,0,1
+1028,2,4,Double,27,Yes,Booking.com,Peak,3,0
+1029,2,1,Double,29,Yes,Booking.com,Peak,3,0
+1030,4,5,Family,46,Yes,Website,Normal,3,1
+1031,2,4,Double,38,No,Booking.com,Normal,1,0
+1032,2,7,Double,27,Yes,Website,Normal,5,0
+1033,1,6,Single,31,Yes,Phone,Normal,4,0
+1034,1,1,Single,9,No,Phone,Off season,4,0
+1035,3,1,Family,23,Yes,Phone,Peak,4,0
+1036,2,1,Double,14,No,Booking.com,Normal,2,0
+1037,5,3,Family,48,No,Phone,Normal,5,0
+1038,2,4,Double,32,No,Website,Normal,0,1
+1039,2,4,Double,14,Yes,Website,Peak,5,0
+1040,1,4,Single,43,Yes,Website,Normal,4,0
+1041,1,3,Single,39,Yes,Website,Off season,4,0
+1042,2,2,Double,18,No,Phone,Off season,2,0
+1043,5,1,Family,60,Yes,Phone,Peak,3,0
+1044,2,4,Double,29,Yes,Website,Peak,4,0
+1045,2,6,Double,10,No,Phone,Peak,2,0
+1046,2,7,Double,7,No,Booking.com,Off season,5,0
+1047,2,4,Double,35,Yes,Booking.com,Peak,3,0
+1048,4,5,Family,43,No,Phone,Normal,0,1
+1049,1,2,Single,53,No,Phone,Off season,4,1
+1050,4,4,Family,6,No,Phone,Normal,3,0
+1051,3,2,Family,15,No,Booking.com,Peak,5,1
+1052,2,1,Double,21,Yes,Website,Off season,2,1
+1053,4,5,Family,32,No,Phone,Peak,5,0
+1054,1,3,Single,24,No,Phone,Off season,0,0
+1055,1,6,Single,43,Yes,Phone,Normal,4,0
+1056,4,2,Family,39,No,Phone,Normal,1,0
+1057,1,7,Single,54,Yes,Phone,Normal,0,1
+1058,4,7,Family,14,Yes,Booking.com,Off season,0,0
+1059,2,1,Double,36,No,Phone,Peak,2,0
+1060,4,5,Family,51,No,Phone,Off season,4,1
+1061,2,4,Double,16,No,Booking.com,Off season,1,0
+1062,5,5,Family,55,Yes,Booking.com,Normal,1,0
+1063,4,3,Family,59,No,Booking.com,Off season,5,1
+1064,1,3,Single,29,Yes,Website,Peak,5,0
+1065,2,7,Double,27,No,Phone,Peak,5,1
+1066,2,3,Double,52,No,Booking.com,Peak,2,0
+1067,1,4,Single,15,Yes,Website,Peak,0,0
+1068,2,4,Double,31,No,Phone,Off season,0,1
+1069,2,2,Double,1,No,Phone,Off season,4,1
+1070,1,6,Single,31,Yes,Website,Peak,2,0
+1071,1,4,Single,57,No,Booking.com,Off season,0,1
+1072,3,2,Family,7,Yes,Booking.com,Off season,4,0
+1073,4,4,Family,56,Yes,Website,Off season,0,0
+1074,2,3,Double,53,No,Booking.com,Off season,1,0
+1075,1,2,Single,6,Yes,Website,Normal,3,0
+1076,3,4,Family,34,No,Booking.com,Peak,2,0
+1077,2,6,Double,15,No,Website,Normal,3,0
+1078,2,1,Double,41,Yes,Booking.com,Off season,0,0
+1079,3,3,Family,35,No,Phone,Off season,5,1
+1080,3,5,Family,55,Yes,Phone,Normal,0,0
+1081,2,3,Double,19,Yes,Website,Normal,1,0
+1082,1,4,Single,40,No,Booking.com,Normal,0,1
+1083,1,7,Single,49,No,Phone,Off season,3,0
+1084,2,6,Double,27,Yes,Website,Off season,2,0
+1085,2,4,Double,38,No,Phone,Off season,0,0
+1086,5,2,Family,40,No,Booking.com,Peak,0,1
+1087,4,3,Family,36,Yes,Website,Peak,1,0
+1088,3,7,Family,38,No,Phone,Normal,3,0
+1089,1,3,Single,11,No,Phone,Peak,0,0
+1090,1,4,Single,56,No,Booking.com,Peak,0,0
+1091,5,5,Family,40,Yes,Website,Normal,1,0
+1092,1,1,Single,25,No,Booking.com,Normal,1,1
+1093,2,2,Double,60,Yes,Website,Off season,4,0
+1094,2,7,Double,43,No,Website,Peak,5,1
+1095,2,3,Double,47,No,Phone,Peak,3,0
+1096,3,7,Family,18,Yes,Phone,Peak,3,0
+1097,1,3,Single,16,Yes,Booking.com,Normal,1,0
+1098,5,4,Family,5,Yes,Phone,Peak,2,0
+1099,2,6,Double,13,No,Booking.com,Normal,5,0
+1100,1,1,Single,35,Yes,Website,Normal,1,0
+1101,2,5,Double,60,Yes,Website,Normal,4,0
+1102,2,4,Double,42,No,Website,Off season,0,0
+1103,2,2,Double,32,No,Phone,Normal,1,1
+1104,5,4,Family,9,No,Website,Normal,0,0
+1105,2,7,Double,53,No,Booking.com,Normal,3,1
+1106,2,5,Double,53,No,Booking.com,Normal,3,0
+1107,2,6,Double,31,Yes,Booking.com,Off season,5,0
+1108,1,2,Single,9,Yes,Website,Peak,0,0
+1109,1,6,Single,29,No,Website,Normal,0,0
+1110,5,4,Family,29,No,Website,Off season,1,1
+1111,1,2,Single,55,No,Website,Peak,5,0
+1112,2,5,Double,57,Yes,Booking.com,Peak,4,0
+1113,1,4,Single,58,Yes,Website,Normal,5,1
+1114,2,1,Double,18,Yes,Phone,Normal,4,0
+1115,1,7,Single,20,Yes,Website,Peak,3,0
+1116,4,4,Family,40,No,Booking.com,Off season,0,1
+1117,1,6,Single,39,No,Phone,Off season,5,0
+1118,3,2,Family,55,Yes,Booking.com,Normal,2,0
+1119,3,5,Family,60,No,Website,Normal,2,1
+1120,2,1,Double,1,Yes,Website,Normal,3,0
+1121,3,1,Family,19,No,Phone,Off season,2,0
+1122,3,3,Family,42,Yes,Phone,Off season,1,0
+1123,2,4,Double,17,No,Website,Normal,2,0
+1124,2,6,Double,27,Yes,Website,Off season,2,0
+1125,3,6,Family,43,Yes,Phone,Off season,5,0
+1126,1,3,Single,29,No,Website,Normal,2,1
+1127,1,6,Single,57,No,Website,Off season,3,1
+1128,1,5,Single,4,Yes,Booking.com,Peak,4,0
+1129,1,4,Single,42,No,Phone,Normal,4,1
+1130,3,1,Family,47,No,Website,Peak,3,1
+1131,2,6,Double,19,No,Booking.com,Off season,3,0
+1132,2,5,Double,51,No,Phone,Peak,1,1
+1133,5,3,Family,55,Yes,Phone,Off season,0,1
+1134,1,1,Single,10,No,Phone,Off season,3,0
+1135,5,6,Family,31,No,Booking.com,Off season,2,0
+1136,5,4,Family,51,No,Website,Peak,1,1
+1137,1,7,Single,1,Yes,Website,Peak,3,0
+1138,3,4,Family,53,Yes,Website,Normal,3,1
+1139,2,1,Double,7,Yes,Website,Off season,5,0
+1140,2,4,Double,1,No,Booking.com,Peak,1,0
+1141,2,1,Double,21,Yes,Website,Off season,5,0
+1142,2,7,Double,31,No,Website,Normal,3,0
+1143,5,5,Family,59,No,Website,Off season,0,1
+1144,2,5,Double,20,Yes,Phone,Off season,3,0
+1145,1,4,Single,39,No,Phone,Off season,3,1
+1146,2,6,Double,12,No,Phone,Normal,1,0
+1147,5,3,Family,58,No,Website,Normal,5,0
+1148,2,7,Double,60,No,Phone,Peak,4,1
+1149,5,1,Family,42,No,Website,Peak,1,1
+1150,2,1,Double,50,No,Phone,Normal,1,1
+1151,1,1,Single,22,No,Phone,Off season,1,1
+1152,3,7,Family,4,No,Phone,Peak,4,1
+1153,3,4,Family,16,No,Phone,Peak,4,1
+1154,1,7,Single,44,Yes,Booking.com,Peak,3,0
+1155,1,1,Single,50,Yes,Booking.com,Peak,4,1
+1156,3,7,Family,13,No,Website,Off season,2,0
+1157,4,6,Family,55,Yes,Website,Off season,2,0
+1158,1,1,Single,54,Yes,Phone,Normal,0,1
+1159,2,3,Double,18,Yes,Website,Normal,2,0
+1160,2,3,Double,40,Yes,Website,Off season,3,0
+1161,1,7,Single,27,No,Phone,Normal,4,0
+1162,2,1,Double,28,Yes,Website,Off season,4,0
+1163,1,3,Single,20,No,Website,Normal,0,0
+1164,1,6,Single,59,Yes,Booking.com,Peak,5,0
+1165,5,3,Family,26,No,Booking.com,Off season,4,0
+1166,5,3,Family,58,No,Website,Normal,4,0
+1167,1,6,Single,25,No,Booking.com,Peak,4,0
+1168,5,4,Family,44,No,Booking.com,Normal,1,0
+1169,1,1,Single,34,No,Phone,Off season,5,0
+1170,1,5,Single,34,No,Website,Peak,4,0
+1171,4,7,Family,40,Yes,Website,Peak,4,0
+1172,1,7,Single,49,No,Booking.com,Normal,4,1
+1173,1,7,Single,23,No,Booking.com,Off season,2,1
+1174,3,4,Family,19,Yes,Phone,Normal,1,0
+1175,5,6,Family,57,Yes,Phone,Normal,2,0
+1176,5,6,Family,8,No,Booking.com,Off season,1,1
+1177,5,2,Family,52,No,Phone,Peak,1,0
+1178,2,1,Double,5,Yes,Phone,Peak,3,0
+1179,1,3,Single,43,No,Booking.com,Off season,4,0
+1180,2,5,Double,31,No,Phone,Off season,3,0
+1181,2,7,Double,10,Yes,Booking.com,Peak,3,0
+1182,1,6,Single,32,Yes,Booking.com,Peak,3,0
+1183,3,5,Family,23,Yes,Booking.com,Normal,0,1
+1184,4,1,Family,33,Yes,Website,Normal,2,0
+1185,2,3,Double,31,Yes,Website,Peak,4,0
+1186,2,3,Double,13,Yes,Booking.com,Normal,0,1
+1187,2,1,Double,55,Yes,Phone,Normal,4,0
+1188,2,3,Double,50,No,Phone,Off season,4,1
+1189,1,5,Single,40,No,Phone,Off season,3,1
+1190,4,1,Family,51,No,Phone,Peak,3,1
+1191,1,6,Single,56,No,Booking.com,Normal,5,1
+1192,1,6,Single,1,No,Booking.com,Off season,0,0
+1193,1,2,Single,39,Yes,Booking.com,Off season,1,0
+1194,3,1,Family,42,Yes,Website,Normal,1,0
+1195,5,4,Family,5,No,Phone,Off season,0,0
+1196,1,3,Single,27,Yes,Phone,Peak,4,0
+1197,2,1,Double,7,Yes,Booking.com,Peak,2,0
+1198,2,7,Double,5,Yes,Phone,Normal,5,0
+1199,4,2,Family,1,Yes,Phone,Normal,0,0
+1200,2,3,Double,16,No,Website,Peak,1,1
+1201,5,2,Family,31,No,Website,Normal,0,1
+1202,4,1,Family,30,Yes,Phone,Off season,1,0
+1203,1,3,Single,35,Yes,Website,Off season,5,0
+1204,2,5,Double,26,No,Website,Off season,4,1
+1205,1,3,Single,34,Yes,Website,Off season,3,0
+1206,4,1,Family,0,No,Booking.com,Normal,5,0
+1207,1,1,Single,59,No,Phone,Off season,2,0
+1208,2,3,Double,53,Yes,Booking.com,Off season,2,1
+1209,5,5,Family,4,No,Website,Normal,5,1
+1210,1,6,Single,35,No,Phone,Peak,4,0
+1211,2,6,Double,60,No,Booking.com,Normal,5,0
+1212,1,6,Single,20,No,Website,Normal,4,0
+1213,3,6,Family,59,Yes,Booking.com,Normal,0,0
+1214,3,4,Family,35,No,Phone,Off season,0,0
+1215,5,1,Family,34,Yes,Booking.com,Normal,5,1
+1216,2,7,Double,38,No,Phone,Peak,5,0
+1217,1,4,Single,23,Yes,Phone,Peak,1,0
+1218,2,6,Double,58,No,Website,Peak,4,0
+1219,3,2,Family,31,No,Website,Normal,3,0
+1220,5,2,Family,0,Yes,Booking.com,Normal,0,0
+1221,5,4,Family,10,Yes,Booking.com,Off season,4,0
+1222,5,2,Family,4,Yes,Booking.com,Peak,1,0
+1223,3,5,Family,46,No,Website,Off season,0,0
+1224,5,5,Family,39,No,Booking.com,Off season,3,1
+1225,2,6,Double,43,Yes,Phone,Normal,3,0
+1226,5,4,Family,31,No,Booking.com,Peak,5,1
+1227,2,4,Double,34,No,Phone,Peak,3,1
+1228,1,5,Single,51,Yes,Booking.com,Peak,5,0
+1229,1,2,Single,12,Yes,Phone,Normal,0,0
+1230,1,1,Single,30,No,Website,Off season,5,0
+1231,2,2,Double,6,No,Website,Normal,0,0
+1232,3,1,Family,49,No,Website,Off season,3,0
+1233,1,1,Single,58,Yes,Phone,Normal,5,1
+1234,1,1,Single,58,No,Website,Normal,4,0
+1235,1,1,Single,43,Yes,Booking.com,Peak,2,0
+1236,2,1,Double,39,No,Website,Off season,5,0
+1237,2,4,Double,29,No,Booking.com,Off season,0,1
+1238,3,4,Family,33,No,Booking.com,Peak,0,1
+1239,5,1,Family,37,Yes,Booking.com,Peak,5,0
+1240,2,4,Double,30,No,Website,Peak,1,0
+1241,1,2,Single,19,No,Booking.com,Off season,2,0
+1242,3,2,Family,30,No,Booking.com,Normal,2,0
+1243,1,5,Single,37,Yes,Website,Peak,4,0
+1244,3,4,Family,22,Yes,Website,Off season,1,0
+1245,2,2,Double,42,No,Booking.com,Off season,3,0
+1246,2,7,Double,37,No,Booking.com,Normal,3,1
+1247,1,4,Single,56,Yes,Phone,Peak,0,0
+1248,3,4,Family,39,Yes,Website,Normal,5,0
+1249,2,7,Double,47,No,Website,Normal,1,0
+1250,1,3,Single,0,Yes,Phone,Peak,4,0
+1251,2,4,Double,12,No,Website,Peak,1,1
+1252,1,2,Single,56,No,Booking.com,Peak,2,0
+1253,1,2,Single,12,Yes,Website,Normal,0,1
+1254,3,4,Family,41,Yes,Phone,Peak,2,0
+1255,2,7,Double,23,Yes,Booking.com,Off season,3,0
+1256,1,1,Single,9,Yes,Website,Peak,4,0
+1257,2,3,Double,38,No,Booking.com,Peak,0,0
+1258,3,7,Family,34,No,Website,Normal,1,1
+1259,2,7,Double,8,No,Website,Off season,0,0
+1260,5,1,Family,10,No,Booking.com,Off season,2,0
+1261,2,2,Double,20,No,Booking.com,Off season,3,0
+1262,2,4,Double,17,No,Booking.com,Off season,5,1
+1263,1,2,Single,28,Yes,Phone,Peak,2,0
+1264,2,5,Double,10,No,Phone,Off season,0,1
+1265,1,3,Single,28,No,Website,Off season,0,0
+1266,4,4,Family,28,No,Phone,Normal,2,0
+1267,2,3,Double,24,Yes,Website,Normal,1,0
+1268,1,3,Single,57,Yes,Phone,Off season,4,0
+1269,1,7,Single,17,Yes,Website,Peak,0,0
+1270,3,3,Family,12,No,Phone,Normal,5,0
+1271,4,2,Family,45,Yes,Booking.com,Off season,4,0
+1272,1,7,Single,19,No,Phone,Normal,3,0
+1273,3,4,Family,41,Yes,Phone,Peak,1,0
+1274,1,4,Single,14,No,Booking.com,Normal,2,0
+1275,2,7,Double,12,No,Booking.com,Normal,1,0
+1276,3,3,Family,8,Yes,Phone,Off season,0,0
+1277,4,3,Family,14,No,Phone,Off season,3,0
+1278,5,3,Family,20,Yes,Booking.com,Peak,1,0
+1279,2,5,Double,40,No,Phone,Peak,3,1
+1280,2,2,Double,30,Yes,Phone,Off season,3,0
+1281,2,1,Double,10,Yes,Booking.com,Off season,1,1
+1282,5,4,Family,1,Yes,Website,Peak,3,0
+1283,1,3,Single,42,Yes,Phone,Peak,2,0
+1284,1,3,Single,55,No,Phone,Peak,0,1
+1285,2,4,Double,47,Yes,Phone,Peak,1,0
+1286,2,4,Double,52,No,Website,Off season,4,0
+1287,3,5,Family,45,No,Phone,Peak,0,0
+1288,2,1,Double,52,No,Booking.com,Peak,4,1
+1289,4,4,Family,29,Yes,Booking.com,Peak,2,0
+1290,2,3,Double,44,No,Phone,Off season,1,1
+1291,1,5,Single,46,No,Phone,Normal,5,1
+1292,3,4,Family,44,Yes,Website,Peak,2,0
+1293,4,6,Family,58,Yes,Booking.com,Off season,5,0
+1294,2,4,Double,48,Yes,Phone,Peak,0,0
+1295,2,4,Double,28,Yes,Phone,Peak,4,1
+1296,1,1,Single,40,No,Phone,Normal,5,1
+1297,1,4,Single,2,Yes,Phone,Peak,5,0
+1298,2,6,Double,47,No,Phone,Normal,0,1
+1299,3,6,Family,60,No,Website,Normal,2,0
+1300,1,7,Single,1,Yes,Website,Normal,0,0
+1301,2,2,Double,4,Yes,Booking.com,Normal,1,0
+1302,1,2,Single,45,Yes,Booking.com,Off season,1,0
+1303,1,7,Single,40,Yes,Phone,Off season,2,0
+1304,3,1,Family,49,No,Website,Peak,2,0
+1305,1,1,Single,1,No,Website,Peak,2,0
+1306,5,1,Family,14,Yes,Booking.com,Peak,5,0
+1307,2,5,Double,6,No,Phone,Off season,5,1
+1308,1,5,Single,25,No,Website,Peak,1,1
+1309,2,2,Double,0,No,Booking.com,Normal,0,0
+1310,2,2,Double,4,No,Booking.com,Off season,2,1
+1311,1,4,Single,19,No,Website,Off season,4,0
+1312,3,3,Family,6,No,Booking.com,Off season,3,0
+1313,3,3,Family,11,No,Booking.com,Normal,0,1
+1314,5,4,Family,24,Yes,Booking.com,Off season,5,0
+1315,1,1,Single,39,Yes,Phone,Peak,5,0
+1316,1,5,Single,5,Yes,Website,Normal,3,0
+1317,1,4,Single,13,Yes,Website,Off season,4,0
+1318,2,6,Double,56,No,Website,Normal,2,0
+1319,1,5,Single,50,No,Booking.com,Normal,0,1
+1320,4,3,Family,15,Yes,Booking.com,Peak,5,0
+1321,5,6,Family,14,No,Booking.com,Normal,1,0
+1322,1,1,Single,55,No,Website,Peak,0,0
+1323,1,2,Single,8,Yes,Website,Off season,4,0
+1324,1,2,Single,32,Yes,Phone,Off season,3,0
+1325,3,2,Family,27,Yes,Booking.com,Peak,2,0
+1326,2,6,Double,12,No,Phone,Peak,2,0
+1327,1,4,Single,28,No,Booking.com,Off season,5,0
+1328,1,7,Single,50,No,Website,Normal,3,0
+1329,2,5,Double,34,Yes,Booking.com,Off season,1,0
+1330,2,3,Double,29,No,Phone,Off season,4,0
+1331,2,2,Double,45,No,Website,Peak,1,1
+1332,5,6,Family,23,No,Phone,Normal,3,0
+1333,2,4,Double,31,No,Booking.com,Off season,0,1
+1334,1,1,Single,24,Yes,Website,Normal,2,0
+1335,4,5,Family,45,No,Booking.com,Off season,2,0
+1336,4,4,Family,47,Yes,Website,Normal,0,0
+1337,2,6,Double,45,Yes,Booking.com,Off season,5,1
+1338,4,6,Family,9,No,Website,Off season,4,0
+1339,1,1,Single,7,Yes,Booking.com,Off season,3,0
+1340,3,5,Family,58,Yes,Phone,Peak,3,0
+1341,2,5,Double,34,No,Booking.com,Normal,5,0
+1342,3,1,Family,40,No,Website,Normal,5,1
+1343,4,6,Family,19,Yes,Website,Normal,0,1
+1344,4,5,Family,26,No,Booking.com,Normal,1,1
+1345,1,6,Single,8,Yes,Phone,Peak,4,0
+1346,2,5,Double,52,Yes,Website,Peak,0,0
+1347,1,3,Single,57,No,Phone,Off season,4,1
+1348,3,1,Family,18,Yes,Phone,Peak,2,1
+1349,1,5,Single,15,No,Phone,Off season,0,1
+1350,2,7,Double,0,Yes,Website,Peak,4,0
+1351,2,5,Double,33,No,Phone,Normal,2,0
+1352,2,3,Double,43,No,Phone,Peak,2,0
+1353,2,5,Double,3,No,Phone,Peak,0,0
+1354,4,6,Family,53,Yes,Website,Off season,0,0
+1355,2,6,Double,48,Yes,Phone,Normal,4,0
+1356,2,5,Double,26,Yes,Website,Off season,2,1
+1357,2,7,Double,2,No,Booking.com,Normal,1,0
+1358,2,6,Double,39,Yes,Phone,Normal,3,0
+1359,3,6,Family,24,No,Booking.com,Peak,5,1
+1360,5,7,Family,54,Yes,Website,Normal,0,0
+1361,5,7,Family,29,Yes,Phone,Peak,3,0
+1362,1,2,Single,13,Yes,Booking.com,Off season,0,1
+1363,3,2,Family,59,No,Phone,Normal,1,0
+1364,4,6,Family,7,Yes,Booking.com,Off season,5,0
+1365,4,7,Family,14,Yes,Booking.com,Normal,3,0
+1366,5,6,Family,24,No,Website,Peak,2,1
+1367,1,1,Single,5,No,Booking.com,Off season,1,0
+1368,1,5,Single,23,Yes,Phone,Normal,4,0
+1369,2,1,Double,37,Yes,Phone,Normal,2,0
+1370,3,5,Family,42,Yes,Website,Normal,0,0
+1371,2,3,Double,9,No,Website,Normal,5,0
+1372,4,2,Family,47,Yes,Booking.com,Normal,2,0
+1373,3,3,Family,54,No,Booking.com,Peak,3,1
+1374,2,1,Double,51,No,Website,Off season,1,0
+1375,1,6,Single,47,Yes,Website,Normal,5,0
+1376,3,1,Family,35,No,Phone,Normal,5,0
+1377,2,7,Double,25,No,Website,Off season,5,1
+1378,3,6,Family,54,No,Website,Peak,2,0
+1379,3,7,Family,59,No,Phone,Off season,1,0
+1380,2,6,Double,30,No,Website,Peak,1,0
+1381,1,6,Single,41,Yes,Phone,Off season,4,1
+1382,1,4,Single,60,No,Booking.com,Peak,0,1
+1383,2,2,Double,60,Yes,Website,Off season,5,0
+1384,2,2,Double,40,No,Website,Peak,0,1
+1385,2,3,Double,44,Yes,Booking.com,Off season,3,0
+1386,5,1,Family,49,No,Booking.com,Normal,2,0
+1387,2,3,Double,0,Yes,Website,Peak,0,0
+1388,5,2,Family,1,No,Phone,Off season,5,1
+1389,3,4,Family,30,No,Phone,Off season,1,1
+1390,1,6,Single,58,Yes,Phone,Off season,0,1
+1391,5,4,Family,4,Yes,Website,Off season,0,1
+1392,5,2,Family,0,No,Phone,Peak,0,1
+1393,1,6,Single,10,Yes,Booking.com,Normal,0,1
+1394,1,5,Single,19,No,Booking.com,Peak,3,0
+1395,3,2,Family,19,Yes,Booking.com,Normal,5,0
+1396,1,5,Single,31,No,Booking.com,Normal,4,0
+1397,1,6,Single,6,Yes,Website,Peak,1,0
+1398,1,2,Single,38,Yes,Booking.com,Normal,2,1
+1399,4,1,Family,35,No,Phone,Normal,5,0
+1400,2,4,Double,5,No,Booking.com,Normal,5,1
+1401,1,1,Single,40,No,Booking.com,Off season,5,1
+1402,2,5,Double,42,Yes,Phone,Peak,2,0
+1403,2,4,Double,1,Yes,Website,Normal,0,0
+1404,5,4,Family,4,No,Booking.com,Peak,2,0
+1405,2,2,Double,55,Yes,Phone,Peak,0,0
+1406,1,4,Single,60,Yes,Website,Peak,4,0
+1407,2,5,Double,52,No,Website,Off season,2,0
+1408,2,5,Double,17,Yes,Website,Peak,2,0
+1409,2,2,Double,22,No,Phone,Off season,1,1
+1410,5,6,Family,9,Yes,Website,Normal,4,0
+1411,1,6,Single,40,No,Booking.com,Peak,5,0
+1412,4,2,Family,28,No,Phone,Off season,2,1
+1413,2,5,Double,60,Yes,Phone,Off season,0,0
+1414,2,7,Double,20,Yes,Booking.com,Peak,0,0
+1415,1,2,Single,36,Yes,Website,Off season,2,0
+1416,2,7,Double,55,Yes,Phone,Off season,4,0
+1417,1,4,Single,31,Yes,Phone,Peak,4,1
+1418,3,6,Family,27,No,Website,Off season,5,0
+1419,5,5,Family,2,No,Website,Off season,4,0
+1420,1,1,Single,23,Yes,Booking.com,Normal,0,0
+1421,2,2,Double,23,Yes,Phone,Off season,1,0
+1422,1,3,Single,19,No,Phone,Normal,1,1
+1423,5,4,Family,13,No,Booking.com,Off season,0,0
+1424,4,1,Family,22,Yes,Booking.com,Normal,2,0
+1425,1,1,Single,22,Yes,Phone,Normal,0,1
+1426,2,2,Double,5,Yes,Phone,Peak,3,1
+1427,4,2,Family,30,No,Phone,Normal,2,0
+1428,1,5,Single,51,No,Website,Normal,5,0
+1429,1,2,Single,22,No,Website,Normal,5,1
+1430,1,3,Single,2,Yes,Phone,Normal,5,0
+1431,1,2,Single,42,Yes,Phone,Off season,2,1
+1432,2,5,Double,31,Yes,Phone,Normal,4,0
+1433,4,2,Family,7,Yes,Website,Peak,1,0
+1434,1,7,Single,43,Yes,Website,Off season,2,0
+1435,5,1,Family,27,No,Phone,Normal,3,1
+1436,2,2,Double,39,Yes,Booking.com,Off season,1,1
+1437,1,7,Single,16,Yes,Booking.com,Normal,1,0
+1438,1,6,Single,46,Yes,Website,Off season,5,0
+1439,1,1,Single,8,No,Website,Normal,1,0
+1440,2,1,Double,39,Yes,Website,Peak,3,0
+1441,2,6,Double,40,Yes,Website,Normal,3,0
+1442,4,6,Family,3,No,Website,Normal,2,0
+1443,2,6,Double,26,Yes,Phone,Peak,1,1
+1444,1,6,Single,47,No,Website,Normal,3,1
+1445,3,4,Family,11,No,Phone,Normal,2,0
+1446,1,6,Single,0,Yes,Phone,Normal,5,0
+1447,5,5,Family,38,No,Website,Off season,2,1
+1448,2,1,Double,56,Yes,Website,Off season,5,0
+1449,1,5,Single,58,Yes,Website,Off season,3,0
+1450,1,5,Single,39,No,Phone,Off season,3,0
+1451,1,5,Single,46,Yes,Website,Peak,1,0
+1452,4,7,Family,54,No,Phone,Normal,5,0
+1453,2,1,Double,30,No,Booking.com,Off season,0,1
+1454,2,6,Double,8,No,Website,Off season,0,0
+1455,3,6,Family,52,No,Phone,Off season,4,0
+1456,1,2,Single,28,No,Booking.com,Normal,3,0
+1457,1,2,Single,0,Yes,Booking.com,Peak,4,0
+1458,4,5,Family,45,No,Phone,Peak,2,0
+1459,3,2,Family,14,Yes,Booking.com,Peak,2,1
+1460,1,3,Single,59,Yes,Phone,Peak,5,0
+1461,1,5,Single,7,Yes,Booking.com,Normal,5,0
+1462,2,3,Double,5,No,Booking.com,Peak,3,0
+1463,2,3,Double,3,Yes,Phone,Peak,5,0
+1464,1,3,Single,1,Yes,Booking.com,Off season,5,0
+1465,4,7,Family,40,Yes,Phone,Peak,2,0
+1466,5,7,Family,54,No,Website,Normal,1,0
+1467,2,3,Double,9,No,Website,Normal,1,0
+1468,1,2,Single,36,No,Booking.com,Peak,5,1
+1469,2,2,Double,56,Yes,Phone,Off season,4,1
+1470,1,1,Single,27,Yes,Phone,Off season,3,1
+1471,3,6,Family,48,Yes,Booking.com,Peak,3,0
+1472,1,7,Single,0,Yes,Website,Peak,0,0
+1473,5,1,Family,50,Yes,Website,Off season,5,0
+1474,3,2,Family,8,No,Booking.com,Normal,1,0
+1475,2,2,Double,15,Yes,Booking.com,Off season,2,0
+1476,1,1,Single,52,Yes,Website,Off season,2,1
+1477,2,2,Double,0,Yes,Website,Peak,3,0
+1478,2,6,Double,18,Yes,Booking.com,Normal,5,0
+1479,1,4,Single,10,Yes,Website,Peak,2,0
+1480,4,1,Family,23,Yes,Website,Off season,1,0
+1481,4,5,Family,11,No,Website,Off season,5,0
+1482,2,3,Double,56,Yes,Phone,Normal,5,0
+1483,2,7,Double,58,Yes,Website,Peak,5,1
+1484,1,4,Single,28,No,Website,Peak,4,0
+1485,4,2,Family,5,No,Website,Peak,3,0
+1486,2,4,Double,30,No,Booking.com,Off season,2,1
+1487,3,4,Family,26,No,Booking.com,Off season,3,0
+1488,1,4,Single,5,No,Booking.com,Off season,5,0
+1489,1,6,Single,5,Yes,Phone,Peak,1,0
+1490,1,3,Single,35,No,Website,Peak,0,0
+1491,2,7,Double,54,Yes,Phone,Normal,1,0
+1492,4,2,Family,13,Yes,Website,Off season,1,0
+1493,5,2,Family,24,Yes,Booking.com,Normal,2,0
+1494,1,6,Single,37,Yes,Phone,Off season,1,1
+1495,2,2,Double,5,Yes,Website,Peak,4,0
+1496,2,2,Double,48,Yes,Phone,Off season,1,0
+1497,4,4,Family,26,No,Phone,Off season,5,1
+1498,1,2,Single,3,Yes,Booking.com,Peak,4,0
+1499,2,7,Double,27,No,Booking.com,Off season,2,0
+1500,4,6,Family,14,No,Website,Normal,0,0
+1501,1,6,Single,13,No,Booking.com,Peak,1,0
+1502,5,5,Family,53,Yes,Booking.com,Normal,3,0
+1503,4,7,Family,24,Yes,Website,Normal,5,0
+1504,2,1,Double,6,Yes,Phone,Off season,2,1
+1505,2,2,Double,34,Yes,Website,Peak,4,1
+1506,2,2,Double,35,Yes,Booking.com,Peak,1,0
+1507,5,1,Family,36,No,Website,Peak,2,1
+1508,2,1,Double,22,No,Phone,Off season,1,1
+1509,2,6,Double,22,Yes,Booking.com,Off season,0,0
+1510,5,1,Family,32,Yes,Website,Off season,3,0
+1511,1,3,Single,10,Yes,Booking.com,Normal,0,0
+1512,1,6,Single,14,Yes,Booking.com,Off season,1,0
+1513,1,5,Single,33,No,Phone,Peak,2,1
+1514,4,1,Family,57,No,Website,Peak,4,0
+1515,1,5,Single,40,No,Website,Peak,1,0
+1516,2,5,Double,55,Yes,Phone,Peak,3,0
+1517,2,2,Double,4,No,Booking.com,Normal,2,1
+1518,1,6,Single,49,No,Phone,Normal,2,0
+1519,2,6,Double,59,Yes,Website,Off season,3,1
+1520,2,4,Double,26,Yes,Phone,Normal,4,0
+1521,2,3,Double,5,No,Booking.com,Normal,2,0
+1522,3,5,Family,41,Yes,Booking.com,Peak,5,0
+1523,1,2,Single,54,Yes,Phone,Normal,1,0
+1524,1,2,Single,24,No,Booking.com,Peak,2,0
+1525,5,7,Family,29,Yes,Website,Peak,5,0
+1526,2,7,Double,27,Yes,Phone,Normal,0,0
+1527,4,2,Family,44,No,Website,Normal,3,1
+1528,1,4,Single,9,Yes,Phone,Off season,0,0
+1529,2,1,Double,59,No,Phone,Normal,1,1
+1530,1,7,Single,43,No,Phone,Normal,5,1
+1531,1,1,Single,17,No,Website,Normal,5,0
+1532,2,5,Double,13,No,Website,Peak,0,0
+1533,2,3,Double,48,No,Website,Peak,2,0
+1534,2,4,Double,34,Yes,Booking.com,Normal,2,0
+1535,4,7,Family,0,Yes,Website,Off season,5,0
+1536,1,3,Single,42,No,Website,Peak,3,0
+1537,2,7,Double,20,Yes,Booking.com,Normal,2,0
+1538,1,4,Single,60,Yes,Booking.com,Normal,5,0
+1539,1,1,Single,13,Yes,Phone,Off season,4,0
+1540,4,2,Family,22,Yes,Website,Off season,4,0
+1541,2,7,Double,23,Yes,Phone,Normal,4,0
+1542,1,6,Single,31,No,Phone,Normal,2,1
+1543,4,5,Family,48,No,Website,Peak,3,0
+1544,1,5,Single,38,Yes,Booking.com,Normal,3,0
+1545,5,6,Family,27,No,Booking.com,Off season,0,0
+1546,1,1,Single,41,Yes,Booking.com,Normal,0,0
+1547,5,1,Family,40,No,Booking.com,Off season,0,0
+1548,2,2,Double,14,No,Booking.com,Normal,0,1
+1549,2,1,Double,22,No,Phone,Off season,5,0
+1550,2,1,Double,60,No,Website,Off season,2,1
+1551,4,3,Family,53,No,Booking.com,Peak,0,0
+1552,2,1,Double,0,Yes,Website,Normal,4,0
+1553,4,3,Family,10,No,Website,Off season,3,1
+1554,4,7,Family,3,No,Website,Off season,3,0
+1555,1,4,Single,57,No,Booking.com,Peak,3,1
+1556,3,5,Family,7,No,Booking.com,Normal,4,1
+1557,2,2,Double,5,Yes,Website,Normal,0,0
+1558,3,1,Family,39,Yes,Booking.com,Normal,0,0
+1559,1,4,Single,40,No,Website,Peak,5,0
+1560,2,2,Double,34,Yes,Booking.com,Normal,2,0
+1561,2,1,Double,59,Yes,Booking.com,Peak,5,0
+1562,1,1,Single,29,Yes,Website,Peak,2,0
+1563,1,1,Single,4,No,Phone,Peak,3,1
+1564,1,4,Single,4,No,Booking.com,Peak,1,0
+1565,2,3,Double,40,No,Website,Peak,2,1
+1566,1,6,Single,36,Yes,Website,Normal,2,0
+1567,5,5,Family,0,Yes,Booking.com,Off season,2,0
+1568,1,5,Single,1,Yes,Booking.com,Off season,1,0
+1569,2,1,Double,57,Yes,Website,Normal,1,0
+1570,5,2,Family,17,No,Phone,Peak,0,1
+1571,5,3,Family,29,No,Phone,Off season,3,0
+1572,2,2,Double,12,No,Phone,Peak,4,0
+1573,4,2,Family,50,Yes,Booking.com,Normal,3,0
+1574,2,5,Double,47,No,Phone,Off season,0,0
+1575,2,2,Double,36,No,Phone,Off season,0,1
+1576,1,5,Single,16,No,Phone,Off season,5,0
+1577,4,4,Family,1,Yes,Website,Normal,3,0
+1578,2,2,Double,4,Yes,Booking.com,Normal,2,0
+1579,2,1,Double,0,No,Booking.com,Peak,5,0
+1580,2,5,Double,50,No,Website,Off season,0,1
+1581,3,5,Family,13,Yes,Booking.com,Normal,5,0
+1582,3,5,Family,57,No,Booking.com,Normal,2,0
+1583,1,2,Single,3,No,Phone,Peak,2,0
+1584,1,4,Single,10,No,Booking.com,Normal,1,0
+1585,2,1,Double,41,Yes,Phone,Normal,1,0
+1586,2,1,Double,57,Yes,Phone,Off season,0,1
+1587,1,7,Single,51,No,Booking.com,Normal,2,1
+1588,2,4,Double,5,No,Phone,Off season,0,1
+1589,4,4,Family,54,Yes,Phone,Off season,0,1
+1590,1,7,Single,0,Yes,Website,Normal,5,0
+1591,1,2,Single,5,Yes,Booking.com,Normal,4,0
+1592,3,3,Family,56,Yes,Website,Peak,2,1
+1593,2,6,Double,39,No,Phone,Off season,1,0
+1594,4,1,Family,8,No,Website,Off season,3,0
+1595,3,5,Family,33,Yes,Booking.com,Normal,5,0
+1596,2,3,Double,49,No,Website,Peak,2,0
+1597,3,3,Family,35,Yes,Booking.com,Off season,5,0
+1598,3,1,Family,31,Yes,Website,Peak,5,0
+1599,2,2,Double,31,Yes,Phone,Peak,4,0
+1600,4,7,Family,60,No,Booking.com,Normal,5,1
+1601,3,2,Family,14,No,Phone,Normal,4,0
+1602,2,2,Double,4,No,Phone,Peak,5,0
+1603,5,1,Family,9,No,Website,Off season,0,1
+1604,2,2,Double,17,Yes,Phone,Off season,4,0
+1605,2,1,Double,59,Yes,Phone,Normal,1,1
+1606,4,5,Family,21,Yes,Phone,Normal,2,1
+1607,4,6,Family,59,No,Website,Normal,1,0
+1608,4,5,Family,38,No,Booking.com,Normal,0,0
+1609,3,1,Family,14,Yes,Website,Peak,4,0
+1610,1,5,Single,6,No,Website,Off season,5,0
+1611,2,4,Double,6,Yes,Booking.com,Off season,2,0
+1612,1,7,Single,13,No,Booking.com,Normal,5,0
+1613,3,1,Family,11,No,Booking.com,Normal,5,1
+1614,2,6,Double,4,Yes,Website,Normal,3,0
+1615,1,6,Single,30,No,Phone,Peak,1,0
+1616,1,2,Single,43,Yes,Booking.com,Normal,3,0
+1617,2,7,Double,15,No,Website,Peak,0,0
+1618,2,7,Double,14,Yes,Website,Peak,0,0
+1619,4,4,Family,31,No,Booking.com,Normal,5,0
+1620,2,4,Double,0,No,Phone,Off season,2,0
+1621,5,4,Family,7,No,Booking.com,Off season,5,0
+1622,1,4,Single,54,Yes,Booking.com,Peak,2,0
+1623,1,5,Single,47,No,Phone,Peak,5,1
+1624,2,6,Double,6,No,Booking.com,Off season,4,0
+1625,2,5,Double,11,No,Booking.com,Normal,2,0
+1626,2,3,Double,19,Yes,Website,Off season,4,0
+1627,3,4,Family,50,No,Booking.com,Normal,2,1
+1628,1,4,Single,59,Yes,Phone,Off season,1,0
+1629,2,5,Double,35,Yes,Phone,Normal,2,1
+1630,2,1,Double,29,Yes,Website,Normal,4,0
+1631,2,3,Double,0,No,Phone,Off season,0,1
+1632,1,3,Single,56,No,Booking.com,Off season,4,1
+1633,1,6,Single,17,Yes,Booking.com,Peak,3,0
+1634,1,3,Single,14,Yes,Phone,Normal,1,0
+1635,4,4,Family,25,Yes,Phone,Normal,4,0
+1636,4,6,Family,56,No,Booking.com,Peak,5,0
+1637,2,2,Double,26,Yes,Phone,Normal,0,0
+1638,4,5,Family,11,No,Phone,Peak,1,0
+1639,4,5,Family,59,No,Phone,Normal,3,0
+1640,2,4,Double,1,Yes,Phone,Peak,1,0
+1641,2,7,Double,15,No,Website,Off season,4,0
+1642,2,1,Double,48,No,Website,Normal,5,1
+1643,4,7,Family,3,Yes,Website,Normal,5,0
+1644,3,7,Family,18,No,Booking.com,Normal,0,1
+1645,5,5,Family,47,Yes,Booking.com,Peak,4,1
+1646,4,2,Family,14,Yes,Phone,Off season,2,0
+1647,1,7,Single,31,Yes,Website,Peak,0,1
+1648,1,5,Single,6,Yes,Website,Peak,3,1
+1649,4,4,Family,3,Yes,Phone,Normal,3,0
+1650,1,7,Single,54,No,Booking.com,Off season,3,0
+1651,3,4,Family,9,Yes,Website,Peak,5,0
+1652,1,5,Single,47,Yes,Phone,Normal,2,0
+1653,1,5,Single,31,No,Booking.com,Normal,3,1
+1654,1,4,Single,26,No,Website,Peak,2,0
+1655,4,1,Family,37,No,Website,Off season,5,0
+1656,4,1,Family,58,No,Website,Normal,5,0
+1657,1,2,Single,22,Yes,Phone,Off season,4,0
+1658,1,2,Single,41,Yes,Phone,Off season,5,0
+1659,2,6,Double,54,Yes,Phone,Off season,2,0
+1660,1,7,Single,41,No,Phone,Normal,4,0
+1661,5,5,Family,49,No,Website,Off season,2,0
+1662,4,5,Family,39,No,Website,Peak,0,0
+1663,1,2,Single,6,Yes,Phone,Off season,3,0
+1664,1,7,Single,51,Yes,Website,Peak,5,0
+1665,2,1,Double,3,No,Website,Peak,5,1
+1666,2,5,Double,40,Yes,Website,Normal,0,0
+1667,2,2,Double,40,Yes,Website,Normal,3,0
+1668,2,2,Double,12,Yes,Phone,Off season,1,1
+1669,1,6,Single,42,Yes,Website,Peak,1,0
+1670,2,7,Double,26,Yes,Phone,Peak,5,0
+1671,5,5,Family,31,Yes,Website,Off season,3,0
+1672,2,5,Double,57,Yes,Website,Normal,3,0
+1673,1,5,Single,5,Yes,Booking.com,Normal,0,1
+1674,1,1,Single,38,No,Website,Peak,2,0
+1675,2,4,Double,45,No,Website,Peak,2,1
+1676,3,7,Family,33,No,Phone,Off season,0,1
+1677,1,5,Single,30,No,Booking.com,Peak,0,1
+1678,2,2,Double,21,Yes,Website,Peak,4,0
+1679,2,7,Double,42,Yes,Website,Normal,0,0
+1680,5,6,Family,53,Yes,Phone,Peak,3,0
+1681,3,5,Family,30,Yes,Phone,Off season,0,1
+1682,2,5,Double,14,No,Phone,Normal,2,0
+1683,1,1,Single,59,Yes,Website,Peak,4,0
+1684,2,6,Double,43,Yes,Booking.com,Normal,0,0
+1685,2,6,Double,8,No,Booking.com,Normal,4,1
+1686,2,1,Double,57,No,Phone,Peak,2,1
+1687,1,2,Single,14,Yes,Booking.com,Peak,1,0
+1688,5,1,Family,51,Yes,Booking.com,Peak,0,1
+1689,1,4,Single,11,No,Website,Normal,2,0
+1690,1,3,Single,8,No,Phone,Off season,0,0
+1691,1,3,Single,60,Yes,Phone,Off season,5,0
+1692,1,4,Single,45,No,Phone,Off season,2,0
+1693,1,5,Single,57,No,Phone,Off season,4,0
+1694,1,3,Single,57,No,Booking.com,Off season,3,1
+1695,1,2,Single,53,Yes,Phone,Off season,4,1
+1696,2,6,Double,52,Yes,Website,Peak,5,0
+1697,2,1,Double,1,No,Website,Normal,2,0
+1698,2,7,Double,5,Yes,Phone,Off season,3,0
+1699,2,4,Double,28,Yes,Website,Peak,3,0
+1700,2,5,Double,3,No,Website,Off season,2,0
+1701,4,7,Family,58,No,Booking.com,Peak,0,1
+1702,4,7,Family,27,Yes,Website,Off season,3,0
+1703,4,7,Family,60,No,Phone,Off season,5,0
+1704,4,2,Family,24,No,Booking.com,Peak,1,0
+1705,2,7,Double,43,No,Website,Peak,4,1
+1706,4,1,Family,39,No,Phone,Normal,5,1
+1707,5,1,Family,7,No,Booking.com,Off season,2,0
+1708,1,4,Single,29,Yes,Phone,Peak,3,1
+1709,2,4,Double,40,Yes,Phone,Peak,4,0
+1710,2,5,Double,35,No,Website,Normal,1,1
+1711,2,3,Double,55,No,Website,Peak,5,1
+1712,5,1,Family,14,Yes,Booking.com,Peak,1,0
+1713,2,5,Double,20,Yes,Booking.com,Off season,1,1
+1714,4,3,Family,1,No,Booking.com,Off season,0,0
+1715,2,1,Double,4,No,Website,Off season,0,1
+1716,2,5,Double,23,No,Website,Off season,3,0
+1717,1,1,Single,20,No,Phone,Normal,5,0
+1718,2,5,Double,1,Yes,Phone,Peak,2,0
+1719,3,1,Family,38,Yes,Phone,Off season,5,0
+1720,5,6,Family,22,Yes,Phone,Off season,0,0
+1721,1,4,Single,48,Yes,Website,Peak,4,0
+1722,5,5,Family,46,No,Booking.com,Off season,0,0
+1723,3,5,Family,30,No,Phone,Normal,1,0
+1724,2,2,Double,21,Yes,Phone,Peak,3,0
+1725,1,6,Single,15,No,Booking.com,Normal,2,1
+1726,5,1,Family,58,No,Booking.com,Normal,4,1
+1727,2,2,Double,36,Yes,Booking.com,Peak,3,0
+1728,3,5,Family,16,No,Phone,Normal,0,1
+1729,2,5,Double,9,No,Booking.com,Peak,1,0
+1730,1,2,Single,7,No,Phone,Off season,5,0
+1731,3,2,Family,55,Yes,Phone,Peak,5,1
+1732,1,2,Single,32,No,Phone,Normal,1,1
+1733,3,6,Family,18,Yes,Phone,Normal,4,0
+1734,1,6,Single,2,Yes,Booking.com,Normal,3,0
+1735,4,6,Family,53,No,Phone,Normal,5,1
+1736,1,6,Single,49,Yes,Website,Peak,4,0
+1737,5,4,Family,24,No,Phone,Peak,4,0
+1738,2,7,Double,6,Yes,Phone,Normal,2,1
+1739,5,5,Family,32,No,Phone,Normal,3,1
+1740,1,2,Single,2,Yes,Phone,Off season,2,0
+1741,4,1,Family,22,No,Website,Peak,2,0
+1742,2,2,Double,56,Yes,Phone,Normal,4,0
+1743,1,6,Single,17,Yes,Website,Peak,4,0
+1744,1,1,Single,38,Yes,Booking.com,Off season,1,1
+1745,1,3,Single,13,No,Booking.com,Normal,5,0
+1746,1,7,Single,29,No,Website,Off season,5,0
+1747,1,4,Single,56,No,Phone,Normal,0,0
+1748,2,6,Double,42,Yes,Phone,Peak,5,0
+1749,3,3,Family,10,No,Phone,Normal,5,0
+1750,3,6,Family,44,No,Website,Normal,0,0
+1751,4,2,Family,53,Yes,Booking.com,Off season,0,1
+1752,4,7,Family,60,Yes,Booking.com,Peak,2,0
+1753,2,7,Double,11,No,Phone,Peak,1,0
+1754,1,5,Single,54,Yes,Website,Normal,0,0
+1755,3,6,Family,11,Yes,Phone,Off season,2,0
+1756,5,2,Family,40,No,Phone,Off season,5,0
+1757,2,7,Double,14,No,Booking.com,Normal,3,0
+1758,2,5,Double,22,No,Phone,Peak,1,1
+1759,2,4,Double,28,No,Website,Off season,3,1
+1760,2,3,Double,42,Yes,Phone,Off season,3,0
+1761,2,7,Double,51,No,Booking.com,Normal,5,1
+1762,2,3,Double,32,Yes,Phone,Peak,4,0
+1763,2,6,Double,20,No,Phone,Normal,3,0
+1764,1,3,Single,31,Yes,Phone,Off season,0,1
+1765,2,2,Double,36,Yes,Booking.com,Peak,5,1
+1766,5,3,Family,8,Yes,Booking.com,Peak,3,0
+1767,4,3,Family,49,Yes,Booking.com,Peak,4,0
+1768,3,2,Family,53,No,Booking.com,Peak,2,0
+1769,2,3,Double,26,Yes,Booking.com,Off season,1,0
+1770,1,7,Single,1,Yes,Booking.com,Normal,3,1
+1771,2,3,Double,1,Yes,Booking.com,Off season,1,1
+1772,3,7,Family,50,No,Booking.com,Normal,1,0
+1773,2,7,Double,5,Yes,Website,Off season,5,0
+1774,4,1,Family,0,Yes,Website,Off season,4,0
+1775,1,7,Single,38,No,Phone,Normal,4,0
+1776,2,3,Double,29,Yes,Website,Normal,5,0
+1777,2,3,Double,27,Yes,Website,Normal,4,0
+1778,2,6,Double,34,Yes,Phone,Peak,3,0
+1779,2,7,Double,34,Yes,Phone,Peak,4,0
+1780,2,7,Double,14,No,Phone,Normal,4,1
+1781,2,3,Double,9,Yes,Website,Off season,1,0
+1782,2,5,Double,15,Yes,Website,Normal,4,0
+1783,5,7,Family,36,Yes,Website,Normal,2,0
+1784,4,7,Family,9,Yes,Phone,Off season,4,0
+1785,1,3,Single,44,Yes,Booking.com,Normal,4,0
+1786,3,3,Family,29,No,Booking.com,Off season,5,0
+1787,1,1,Single,27,Yes,Phone,Peak,0,1
+1788,3,2,Family,12,No,Website,Peak,3,0
+1789,5,4,Family,8,No,Phone,Peak,2,1
+1790,2,6,Double,59,No,Booking.com,Normal,4,0
+1791,5,2,Family,9,No,Booking.com,Off season,1,0
+1792,4,5,Family,38,No,Phone,Normal,1,0
+1793,5,7,Family,59,Yes,Website,Off season,5,0
+1794,1,3,Single,26,Yes,Website,Normal,0,0
+1795,1,3,Single,44,Yes,Website,Off season,0,0
+1796,2,1,Double,3,No,Booking.com,Peak,0,0
+1797,3,3,Family,40,Yes,Website,Normal,2,0
+1798,2,5,Double,46,No,Phone,Off season,3,0
+1799,5,6,Family,42,Yes,Website,Off season,1,1
+1800,1,3,Single,11,No,Booking.com,Peak,1,0
+1801,5,7,Family,24,No,Booking.com,Off season,4,1
+1802,5,6,Family,58,No,Website,Peak,0,0
+1803,1,1,Single,59,Yes,Website,Peak,3,0
+1804,2,1,Double,57,Yes,Website,Off season,3,0
+1805,2,3,Double,19,Yes,Website,Off season,3,0
+1806,2,6,Double,30,No,Phone,Off season,2,0
+1807,3,2,Family,60,No,Booking.com,Peak,3,0
+1808,2,6,Double,50,No,Booking.com,Peak,4,0
+1809,4,2,Family,1,No,Phone,Off season,2,0
+1810,1,5,Single,35,Yes,Phone,Normal,1,0
+1811,1,2,Single,28,No,Booking.com,Peak,0,0
+1812,2,1,Double,58,No,Phone,Off season,0,0
+1813,1,6,Single,17,No,Phone,Peak,5,0
+1814,2,6,Double,3,Yes,Booking.com,Normal,4,0
+1815,2,2,Double,30,Yes,Website,Normal,0,0
+1816,3,6,Family,47,Yes,Website,Peak,3,0
+1817,1,1,Single,28,Yes,Phone,Peak,4,0
+1818,1,6,Single,39,Yes,Phone,Off season,2,0
+1819,1,5,Single,46,No,Booking.com,Peak,5,0
+1820,5,1,Family,4,Yes,Booking.com,Peak,5,0
+1821,1,4,Single,2,No,Booking.com,Peak,5,0
+1822,1,6,Single,47,Yes,Phone,Normal,4,0
+1823,2,4,Double,36,Yes,Booking.com,Normal,0,1
+1824,1,2,Single,46,Yes,Website,Normal,4,0
+1825,1,7,Single,10,Yes,Website,Off season,2,0
+1826,3,3,Family,53,Yes,Booking.com,Off season,1,0
+1827,2,6,Double,18,Yes,Phone,Peak,4,0
+1828,1,7,Single,12,No,Website,Peak,2,0
+1829,2,3,Double,5,No,Phone,Off season,2,1
+1830,5,4,Family,53,Yes,Website,Off season,3,1
+1831,3,6,Family,27,No,Booking.com,Off season,2,1
+1832,5,5,Family,53,No,Website,Off season,1,1
+1833,2,3,Double,2,Yes,Booking.com,Off season,5,0
+1834,1,4,Single,37,No,Phone,Off season,3,0
+1835,1,3,Single,44,Yes,Booking.com,Normal,0,1
+1836,2,3,Double,21,Yes,Website,Normal,2,0
+1837,3,7,Family,1,No,Booking.com,Normal,4,0
+1838,2,6,Double,25,No,Website,Normal,5,0
+1839,2,4,Double,43,No,Phone,Peak,1,0
+1840,3,4,Family,27,No,Booking.com,Normal,4,1
+1841,3,3,Family,56,Yes,Booking.com,Peak,1,0
+1842,1,1,Single,19,Yes,Phone,Normal,3,0
+1843,1,6,Single,9,Yes,Website,Normal,2,0
+1844,1,7,Single,13,No,Website,Off season,1,1
+1845,4,1,Family,30,Yes,Phone,Peak,3,0
+1846,2,6,Double,13,No,Booking.com,Normal,3,0
+1847,1,4,Single,8,No,Website,Normal,2,0
+1848,5,7,Family,27,No,Booking.com,Peak,2,0
+1849,5,1,Family,14,Yes,Website,Normal,2,0
+1850,1,5,Single,38,No,Website,Off season,1,1
+1851,1,1,Single,13,No,Phone,Peak,2,0
+1852,1,4,Single,9,No,Phone,Normal,5,0
+1853,1,3,Single,26,Yes,Website,Normal,5,0
+1854,1,4,Single,51,Yes,Phone,Off season,5,1
+1855,2,7,Double,51,Yes,Website,Normal,1,0
+1856,2,6,Double,29,Yes,Phone,Off season,5,0
+1857,1,3,Single,27,No,Booking.com,Off season,0,0
+1858,2,5,Double,23,No,Booking.com,Normal,4,0
+1859,1,7,Single,11,No,Booking.com,Normal,5,1
+1860,1,3,Single,60,No,Website,Off season,4,0
+1861,2,4,Double,3,No,Phone,Peak,0,0
+1862,2,3,Double,3,No,Phone,Normal,2,0
+1863,1,5,Single,17,Yes,Phone,Normal,3,1
+1864,2,3,Double,40,Yes,Booking.com,Peak,2,0
+1865,5,4,Family,15,Yes,Website,Off season,0,1
+1866,1,6,Single,31,No,Phone,Normal,3,0
+1867,1,7,Single,57,No,Website,Peak,2,1
+1868,1,5,Single,46,Yes,Phone,Off season,5,1
+1869,5,3,Family,27,No,Website,Peak,5,0
+1870,5,1,Family,53,No,Website,Peak,4,1
+1871,2,5,Double,32,Yes,Booking.com,Peak,2,0
+1872,1,7,Single,59,No,Phone,Off season,5,0
+1873,2,5,Double,42,Yes,Booking.com,Normal,1,0
+1874,2,1,Double,26,Yes,Website,Normal,5,0
+1875,2,4,Double,38,No,Website,Peak,1,1
+1876,2,2,Double,4,No,Booking.com,Off season,4,0
+1877,4,6,Family,38,No,Booking.com,Normal,3,0
+1878,1,3,Single,21,No,Phone,Normal,1,0
+1879,4,2,Family,34,Yes,Booking.com,Normal,2,0
+1880,5,1,Family,40,No,Booking.com,Normal,0,1
+1881,4,3,Family,18,No,Phone,Off season,3,1
+1882,5,2,Family,39,No,Booking.com,Normal,3,0
+1883,1,7,Single,18,No,Website,Normal,4,1
+1884,3,1,Family,25,Yes,Website,Peak,4,0
+1885,1,7,Single,49,No,Booking.com,Normal,2,0
+1886,2,5,Double,17,No,Phone,Off season,0,0
+1887,5,7,Family,40,No,Booking.com,Off season,4,1
+1888,2,4,Double,48,No,Phone,Normal,1,0
+1889,1,4,Single,18,Yes,Booking.com,Normal,3,0
+1890,3,4,Family,37,No,Phone,Normal,1,0
+1891,3,2,Family,39,Yes,Booking.com,Off season,5,0
+1892,1,3,Single,39,Yes,Website,Off season,5,0
+1893,1,3,Single,1,No,Booking.com,Off season,1,0
+1894,1,4,Single,23,Yes,Website,Normal,5,0
+1895,2,2,Double,18,Yes,Website,Peak,4,0
+1896,1,6,Single,38,No,Website,Peak,3,0
+1897,1,7,Single,38,No,Website,Peak,3,0
+1898,1,1,Single,47,Yes,Booking.com,Off season,3,0
+1899,2,7,Double,24,Yes,Phone,Normal,5,0
+1900,5,6,Family,34,Yes,Phone,Normal,5,1
+1901,2,7,Double,52,Yes,Phone,Normal,5,0
+1902,5,4,Family,27,Yes,Website,Peak,2,0
+1903,3,6,Family,10,No,Phone,Off season,2,1
+1904,1,7,Single,30,Yes,Phone,Peak,2,0
+1905,1,4,Single,57,No,Website,Normal,2,1
+1906,2,3,Double,50,No,Booking.com,Normal,4,1
+1907,1,7,Single,8,Yes,Booking.com,Normal,0,0
+1908,2,5,Double,23,No,Phone,Off season,1,0
+1909,2,4,Double,45,No,Booking.com,Normal,1,0
+1910,3,2,Family,38,No,Phone,Normal,5,1
+1911,1,5,Single,19,Yes,Booking.com,Peak,2,0
+1912,5,7,Family,33,No,Phone,Off season,1,0
+1913,3,5,Family,54,No,Booking.com,Normal,3,0
+1914,2,6,Double,10,No,Website,Normal,3,1
+1915,1,3,Single,14,No,Website,Peak,1,0
+1916,3,6,Family,12,No,Phone,Normal,4,0
+1917,1,7,Single,47,Yes,Booking.com,Peak,2,0
+1918,2,6,Double,6,No,Booking.com,Peak,2,0
+1919,5,5,Family,55,Yes,Website,Normal,4,0
+1920,1,3,Single,51,Yes,Booking.com,Off season,1,1
+1921,4,2,Family,2,No,Booking.com,Normal,0,0
+1922,3,2,Family,33,No,Website,Peak,1,1
+1923,4,4,Family,6,Yes,Phone,Off season,0,1
+1924,1,4,Single,5,No,Website,Peak,4,0
+1925,4,3,Family,36,Yes,Booking.com,Normal,0,0
+1926,2,7,Double,41,Yes,Booking.com,Off season,4,0
+1927,1,3,Single,48,No,Booking.com,Normal,3,0
+1928,2,5,Double,30,No,Booking.com,Normal,2,0
+1929,1,3,Single,17,No,Booking.com,Normal,0,0
+1930,1,4,Single,0,No,Booking.com,Normal,3,1
+1931,1,7,Single,27,No,Website,Normal,2,0
+1932,3,2,Family,49,Yes,Website,Peak,2,0
+1933,2,7,Double,33,No,Website,Off season,2,0
+1934,1,5,Single,43,Yes,Phone,Peak,1,0
+1935,1,7,Single,10,Yes,Phone,Off season,3,0
+1936,2,7,Double,46,No,Website,Normal,3,0
+1937,2,3,Double,9,No,Phone,Off season,2,0
+1938,2,4,Double,19,No,Booking.com,Normal,3,1
+1939,2,1,Double,26,No,Booking.com,Peak,3,0
+1940,1,7,Single,45,Yes,Website,Off season,5,0
+1941,2,1,Double,20,No,Phone,Normal,4,0
+1942,1,7,Single,13,No,Phone,Peak,0,1
+1943,2,6,Double,30,No,Website,Off season,3,0
+1944,4,2,Family,17,No,Website,Peak,0,0
+1945,2,5,Double,23,No,Phone,Peak,3,1
+1946,3,3,Family,49,No,Website,Peak,4,1
+1947,1,5,Single,5,No,Website,Normal,4,0
+1948,4,5,Family,33,No,Booking.com,Peak,1,0
+1949,1,7,Single,50,No,Phone,Normal,5,0
+1950,1,3,Single,29,Yes,Phone,Normal,2,0
+1951,4,3,Family,38,Yes,Website,Peak,5,0
+1952,2,7,Double,31,Yes,Booking.com,Peak,4,0
+1953,4,1,Family,32,No,Booking.com,Normal,2,0
+1954,3,6,Family,4,Yes,Booking.com,Peak,4,0
+1955,3,5,Family,59,No,Booking.com,Off season,1,0
+1956,4,7,Family,17,No,Phone,Off season,1,0
+1957,1,2,Single,41,No,Phone,Off season,5,0
+1958,2,1,Double,25,No,Website,Off season,3,1
+1959,1,3,Single,27,Yes,Phone,Peak,4,0
+1960,2,5,Double,29,Yes,Booking.com,Normal,5,0
+1961,1,2,Single,49,Yes,Website,Normal,1,1
+1962,5,7,Family,2,Yes,Booking.com,Normal,0,0
+1963,2,2,Double,42,Yes,Website,Normal,1,0
+1964,2,2,Double,59,Yes,Phone,Peak,1,0
+1965,2,1,Double,53,No,Website,Normal,5,0
+1966,1,4,Single,3,No,Phone,Normal,1,1
+1967,2,5,Double,52,Yes,Website,Peak,4,0
+1968,5,1,Family,10,Yes,Website,Normal,5,0
+1969,4,4,Family,12,Yes,Website,Off season,2,0
+1970,3,4,Family,1,Yes,Phone,Normal,3,0
+1971,1,3,Single,23,No,Website,Normal,5,0
+1972,3,6,Family,41,No,Phone,Peak,2,0
+1973,2,1,Double,9,Yes,Website,Off season,0,1
+1974,1,2,Single,44,No,Website,Peak,4,0
+1975,5,3,Family,23,No,Website,Normal,1,1
+1976,3,6,Family,51,Yes,Phone,Peak,1,1
+1977,1,3,Single,25,No,Phone,Off season,2,1
+1978,1,3,Single,1,No,Website,Off season,1,0
+1979,1,5,Single,24,Yes,Website,Peak,0,0
+1980,1,1,Single,26,Yes,Website,Normal,3,0
+1981,4,2,Family,54,Yes,Phone,Normal,3,0
+1982,2,2,Double,20,No,Booking.com,Off season,5,1
+1983,2,6,Double,53,Yes,Website,Peak,4,1
+1984,1,2,Single,42,Yes,Booking.com,Peak,5,0
+1985,3,2,Family,14,No,Website,Off season,5,0
+1986,4,6,Family,37,No,Website,Normal,3,1
+1987,1,5,Single,47,Yes,Booking.com,Normal,5,1
+1988,1,2,Single,0,Yes,Booking.com,Peak,1,0
+1989,2,1,Double,36,No,Phone,Normal,1,0
+1990,4,4,Family,13,No,Booking.com,Normal,4,0
+1991,4,6,Family,49,No,Phone,Peak,2,1
+1992,2,7,Double,35,No,Booking.com,Peak,5,0
+1993,4,1,Family,50,No,Phone,Off season,0,0
+1994,1,1,Single,14,No,Website,Peak,4,0
+1995,1,7,Single,22,No,Phone,Normal,4,0
+1996,1,7,Single,32,Yes,Phone,Off season,1,1
+1997,3,7,Family,1,Yes,Booking.com,Off season,2,0
+1998,1,5,Single,55,Yes,Booking.com,Normal,4,0
+1999,3,3,Family,10,Yes,Booking.com,Peak,5,0
+2000,3,7,Family,59,Yes,Booking.com,Off season,3,0
