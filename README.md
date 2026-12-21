@@ -75,7 +75,6 @@ The dataset was divided into 80% training data (1,600 records) and 20% testing d
 | Logistic Regression | 71.25% | 39.13% | 8.18% | 72.30% | 49.92% | 9.62% |
 | Random Forest | 64.75% | 37.19% | 40.91% | 64.15% | 36.51% | 40.66% |
 
-The rule-based baseline classifier is included only as a reference model. It achieved 72.50% test accuracy but 0% precision and recall because it always predicts the majority class.
 
 Data Notice:
 This dataset contains randomly generated sample
