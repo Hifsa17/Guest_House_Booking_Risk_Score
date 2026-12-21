@@ -52,7 +52,7 @@ Tools Used:
  Models Used:
 Three models were evaluated:
 
-1. Baseline Model: Rule-based baseline  using the most frequent class.
+1. Baseline Model: Rule-based baseline using the lead time and deposit paid.
 2. Logistic Regression: A machine learning classification model.
 3. Random Forest: An ensemble learning model using 100 decision trees.
 
