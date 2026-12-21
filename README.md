@@ -63,23 +63,19 @@ Three models were evaluated:
 - Random state: 42
 - Cross-validation: 5-Fold Stratified Cross-Validation
 
- Model Results:
+ Model Evaluation Results
 
-| Model | Accuracy | Precision | Recall |
-|---|---:|---:|---:|
-| Baseline | 72.50% | 0.00% | 0.00% |
-| Logistic Regression | 71.25% | 39.13% | 8.18% |
-| Random Forest | 64.75% | 37.19% | 40.91% |
+The dataset was divided into 80% training data (1,600 records) and 20% testing data (400 records), using random_state=42 and stratified splitting.
 
- 5-Fold Cross-Validation Results
+ Test Set and 5-Fold Cross-Validation Results
 
-Logistic Regression:
-- Average Accuracy: 72.30%
-- Average Precision: 49.92%
-- Average Recall: 9.62%
+| Model | Test Accuracy | Test Precision | Test Recall | CV Accuracy | CV Precision | CV Recall |
+|---|---:|---:|---:|---:|---:|---:|
+| Rule-Based Baseline | 70.50% | 46.15% | 43.64% | 68.85% | 43.19% | 41.01% |
+| Logistic Regression | 71.25% | 39.13% | 8.18% | 72.30% | 49.92% | 9.62% |
+| Random Forest | 64.75% | 37.19% | 40.91% | 64.15% | 36.51% | 40.66% |
 
- Model Evaluation:
-The Baseline model achieved the highest accuracy but failed to identify no-show bookings. Logistic Regression identified some positive cases but had low recall. Random Forest achieved the highest recall of 40.91%, making it more useful for identifying risky bookings in this comparison. However, further improvement and testing are required before real-world use.
+The Dummy Classifier is included only as a reference model. It achieved 72.50% test accuracy but 0% precision and recall because it always predicts the majority class.
 
 Data Notice:
 This dataset contains randomly generated sample
