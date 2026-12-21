@@ -46,8 +46,42 @@ Tools Used:
 - Git
 - GitHub
 
-Data Notice:
 
+## Task 2: Booking Risk Model Comparison
+
+ Models Used:
+Three models were evaluated:
+
+1. Baseline Model: Dummy Classifier using the most frequent class.
+2. Logistic Regression: A machine learning classification model.
+3. Random Forest: An ensemble learning model using 100 decision trees.
+
+ Train-Test Split:
+- Training records: 1,600
+- Testing records: 400
+- Test size: 20%
+- Random state: 42
+- Cross-validation: 5-Fold Stratified Cross-Validation
+
+ Model Results:
+
+| Model | Accuracy | Precision | Recall |
+|---|---:|---:|---:|
+| Baseline | 72.50% | 0.00% | 0.00% |
+| Logistic Regression | 71.25% | 39.13% | 8.18% |
+| Random Forest | 64.75% | 37.19% | 40.91% |
+
+ 5-Fold Cross-Validation Results
+
+Logistic Regression:
+- Average Accuracy: 72.30%
+- Average Precision: 49.92%
+- Average Recall: 9.62%
+
+ Model Evaluation:
+The Baseline model achieved the highest accuracy but failed to identify no-show bookings. Logistic Regression identified some positive cases but had low recall. Random Forest achieved the highest recall of 40.91%, making it more useful for identifying risky bookings in this comparison. However, further improvement and testing are required before real-world use.
+
+Data Notice:
 This dataset contains randomly generated sample
 records for educational and machine learning purposes.
 It does not contain real customer or guest records.
