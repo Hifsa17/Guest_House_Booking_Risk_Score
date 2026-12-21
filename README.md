@@ -85,3 +85,11 @@ Data Notice:
 This dataset contains randomly generated sample
 records for educational and machine learning purposes.
 It does not contain real customer or guest records.
+
+ Model Comparison and Conclusion
+
+The Rule-Based Baseline uses two columns: Lead time and Deposit paid. It predicts a high-risk booking when the lead time is greater than 30 days and no deposit has been paid.
+
+Logistic Regression achieved the highest cross-validation accuracy (72.30%) and precision (49.92%), but its recall was low (9.62%). The Rule-Based Baseline achieved a better recall of 41.01%, while Random Forest achieved 40.66%.
+
+The Rule-Based Baseline is useful for identifying more risky bookings in this dataset. Logistic Regression is more precise, but it misses many risky bookings. Therefore, the best model depends on the project's priority. More data and further testing are needed before using these models in a real guest house.
