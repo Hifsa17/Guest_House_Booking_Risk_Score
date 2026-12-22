@@ -86,3 +86,17 @@ It does not contain real customer or guest records.
 The Rule-Based Baseline uses two columns: Lead time and Deposit paid. It predicts a high-risk booking when the lead time is greater than 30 days and no deposit has been paid.
 
 The Rule-Based Baseline is useful for identifying more risky bookings in this dataset. Logistic Regression is more precise, but it misses many risky bookings. Therefore, the best model depends on the project's priority. More data and further testing are needed before using these models in a real guest house.
+
+ Task 3 – Streamlit App Testing
+
+The Streamlit application was tested with two booking examples.
+
+| Test | Risk Score | Prediction |
+|------|------------|------------|
+| Test 1 | 25% | Low Risk |
+| Test 2 | 75% | High Risk |
+
+Both tests worked successfully.
+
+The application loads the saved Random Forest model
+and predicts booking risk using the entered details.
