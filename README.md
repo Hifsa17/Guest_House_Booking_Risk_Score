@@ -100,3 +100,59 @@ Both tests worked successfully.
 
 The application loads the saved Random Forest model
 and predicts booking risk using the entered details.
+
+## Model Card
+
+ Model Name
+Random Forest Classifier
+
+Model Purpose
+The model predicts whether a guest booking may result in a no-show or late cancellation.
+
+ Training Dataset
+The model was trained using 2,000 generated sample booking records.
+
+ Input Features
+- Guests
+- Nights
+- Room type
+- Lead time
+- Deposit paid
+- Channel
+- Season
+- Previous stays
+
+Target Variable
+No-show or late cancellation (0 or 1).
+
+ Model Configuration
+- Algorithm: Random Forest
+- Number of trees: 100
+- Random state: 42
+- Class weight: Balanced
+- Preprocessing: Included in the Pipeline
+
+ Test Performance
+- Test Accuracy: 64.75%
+- Test Recall: 40.91%
+
+ Limitations
+- The dataset contains generated sample data, not real guest records.
+- The model may not perform the same way on real hotel bookings.
+- A recall of 40.91% means the model identifies only about 41 out of every 100 bookings that actually result in no-show or late cancellation.
+- Predictions should be treated as estimates, not guarantees.
+
+ Test Checklist
+
+- [x] Saved Random Forest model successfully.
+- [x] Loaded the saved model in the Streamlit app.
+- [x] Streamlit app runs successfully on localhost.
+- [x] All booking input fields are displayed.
+- [x] Tested a booking with 25% risk score – Low Risk.
+- [x] Tested a booking with 75% risk score – High Risk.
+- [x] Risk score and prediction are displayed successfully.
+
+ Final Status
+
+The model and Streamlit application were tested successfully
+using two sample booking cases.
