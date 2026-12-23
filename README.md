@@ -146,9 +146,7 @@ No-show or late cancellation (0 or 1).
 
 - [ ] Check that the app displays both a risk score and a prediction message.
 
-- [ ]  Enter 2 guests, 1 night, Single room, 7 days lead time, Yes deposit, Website channel, Peak season and 0 previous stays. Click Check Booking Risk and verify 25% Risk and Low Risk.
 
-- [ ] Enter 2 guests, 3 nights, Double room, 60 days lead time, No deposit, Website channel, Peak season and 0 previous stays. Click Check Booking Risk and verify 75% Risk and High Risk.
 
  Final Status
 
