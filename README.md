@@ -98,7 +98,7 @@ Random Forest Classifier
 
 Model Selection
 
-Random Forest was selected because its trained model can be saved and reused in the Streamlit app. However, the Rule-Based Baseline performed better on this sample dataset in accuracy (70.50%) and recall (43.64%), compared with Random Forest (64.75% accuracy and 40.91% recall).
+Random Forest was selected because Task 3 required a trained machine learning model to be saved and deployed. The Rule-Based Baseline uses predefined rules and is not a trained model. Although the baseline achieved better accuracy (70.50%) and recall (43.64%), Random Forest was selected to fulfill the trained model deployment requirement.
 
 Model Purpose
 The model predicts whether a guest booking may result in a no-show or late cancellation.
