@@ -89,17 +89,7 @@ The Rule-Based Baseline is useful for identifying more risky bookings in this da
 
 ## Task 3 – Streamlit App Testing
 
-The Streamlit application was tested with two booking examples.
-
-| Test | Risk Score | Prediction |
-|------|------------|------------|
-| Test 1 | 25% | Low Risk |
-| Test 2 | 75% | High Risk |
-
-Both tests worked successfully.
-
-The application loads the saved Random Forest model
-and predicts booking risk using the entered details.
+The app was tested with two sample bookings. Test steps and expected results are provided in the Test Checklist below.
 
 ## Model Card
 
