@@ -153,6 +153,6 @@ using two sample booking cases.
 
 ## Project Demo Video
 
-[Watch the Guest House Booking Risk Score Demo](https://drive.google.com/file/d/14L-T6e72IxSgBCS8nl_Q9C9vnLFScew-/view?usp=sharing)
+https://drive.google.com/file/d/14L-T6e72IxSgBCS8nl_Q9C9vnLFScew-/view?usp=sharing
 
 The video demonstrates the Streamlit application, booking inputs, and two risk prediction test cases.
