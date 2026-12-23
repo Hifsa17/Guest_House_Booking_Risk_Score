@@ -87,7 +87,7 @@ The Rule-Based Baseline uses two columns: Lead time and Deposit paid. It predict
 
 The Rule-Based Baseline is useful for identifying more risky bookings in this dataset. Logistic Regression is more precise, but it misses many risky bookings. Therefore, the best model depends on the project's priority. More data and further testing are needed before using these models in a real guest house.
 
- Task 3 – Streamlit App Testing
+## Task 3 – Streamlit App Testing
 
 The Streamlit application was tested with two booking examples.
 
