@@ -106,6 +106,10 @@ and predicts booking risk using the entered details.
  Model Name
 Random Forest Classifier
 
+Model Selection
+
+Random Forest was selected because its trained model can be saved and reused in the Streamlit app. However, the Rule-Based Baseline performed better on this sample dataset in accuracy (70.50%) and recall (43.64%), compared with Random Forest (64.75% accuracy and 40.91% recall).
+
 Model Purpose
 The model predicts whether a guest booking may result in a no-show or late cancellation.
 
@@ -144,13 +148,13 @@ No-show or late cancellation (0 or 1).
 
  Test Checklist
 
-- [x] Saved Random Forest model successfully.
-- [x] Loaded the saved model in the Streamlit app.
-- [x] Streamlit app runs successfully on localhost.
-- [x] All booking input fields are displayed.
-- [x] Tested a booking with 25% risk score – Low Risk.
-- [x] Tested a booking with 75% risk score – High Risk.
-- [x] Risk score and prediction are displayed successfully.
+- [ ] Run the Streamlit app and check that the booking form opens successfully.
+
+- [ ] Enter 2 guests, 1 night, Single room, 7 days lead time, Yes deposit, Website channel, Peak season and 0 previous stays. Click Check Booking Risk and verify that the result shows 25% Risk and Low Risk.
+
+- [ ] Enter 2 guests, 3 nights, Double room, 60 days lead time, No deposit, Website channel, Peak season and 0 previous stays. Click Check Booking Risk and verify that the result shows 75% Risk and High Risk.
+
+- [ ] Check that the app displays both a risk score and a prediction message.
 
  Final Status
 
